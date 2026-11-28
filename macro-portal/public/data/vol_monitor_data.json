@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-11-28T11:32:04",
+  "scan_date": "2026-11-28T19:48:51",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -310,20 +310,6 @@
       "sector": "Korea (MSCI)"
     },
     {
-      "ticker": "TLT",
-      "current_rv": 11.6,
-      "baseline_rv": 9.7,
-      "z_score": 0.8,
-      "vrp": 0.006,
-      "beta_30d": -0.092,
-      "consec_vol": 5,
-      "excess_10d": 5.6,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.09, 5d consec vol",
-      "sector": "Long-term Treasury"
-    },
-    {
       "ticker": "GLD",
       "current_rv": 35.1,
       "baseline_rv": 28.1,
@@ -485,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
+  "flagged_count": 29,
   "alert_count": 12,
   "high_count": 6
 }
