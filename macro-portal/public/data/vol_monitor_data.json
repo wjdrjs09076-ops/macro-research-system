@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-11-29T01:07:31",
+  "scan_date": "2026-11-29T09:15:19",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -226,6 +226,34 @@
       "sector": "FTSE 100"
     },
     {
+      "ticker": "GC=F",
+      "current_rv": 43.3,
+      "baseline_rv": 26.5,
+      "z_score": 1.47,
+      "vrp": -0.1298,
+      "beta_30d": 0.69,
+      "consec_vol": 5,
+      "excess_10d": -1.75,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.130, beta=0.69, 5d consec vol",
+      "sector": "Gold Futures"
+    },
+    {
+      "ticker": "ZN=F",
+      "current_rv": 6.3,
+      "baseline_rv": 4.6,
+      "z_score": 1.45,
+      "vrp": -0.002,
+      "beta_30d": -0.11,
+      "consec_vol": 5,
+      "excess_10d": 4.67,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.11, 5d consec vol",
+      "sector": "10Y Treasury Futures"
+    },
+    {
       "ticker": "XAR",
       "current_rv": 43.4,
       "baseline_rv": 29.7,
@@ -254,34 +282,6 @@
       "sector": "Nikkei 225"
     },
     {
-      "ticker": "GC=F",
-      "current_rv": 41.2,
-      "baseline_rv": 26.5,
-      "z_score": 1.28,
-      "vrp": -0.1212,
-      "beta_30d": 0.673,
-      "consec_vol": 5,
-      "excess_10d": -2.56,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "VRP=-0.121, beta=0.67, 5d consec vol",
-      "sector": "Gold Futures"
-    },
-    {
-      "ticker": "ZN=F",
-      "current_rv": 5.9,
-      "baseline_rv": 4.6,
-      "z_score": 1.14,
-      "vrp": 0.0,
-      "beta_30d": -0.108,
-      "consec_vol": 5,
-      "excess_10d": 4.79,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.11, 5d consec vol",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "EWU",
       "current_rv": 21.4,
       "baseline_rv": 15.9,
@@ -308,6 +308,20 @@
       "label": "WATCH",
       "reason": "VRP=-0.142, beta=2.41, 5d consec vol",
       "sector": "Korea (MSCI)"
+    },
+    {
+      "ticker": "TLT",
+      "current_rv": 11.6,
+      "baseline_rv": 9.7,
+      "z_score": 0.79,
+      "vrp": 0.006,
+      "beta_30d": -0.092,
+      "consec_vol": 5,
+      "excess_10d": 5.6,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.09, 5d consec vol",
+      "sector": "Long-term Treasury"
     },
     {
       "ticker": "GLD",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 12,
   "high_count": 6
 }
