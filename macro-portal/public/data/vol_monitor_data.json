@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-11-30T14:02:20",
+  "scan_date": "2026-11-30T14:31:54",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -453,10 +453,10 @@
       "etfs": [
         "ALL"
       ],
-      "current": 221.09,
-      "baseline": 313.1067,
-      "z_score": -0.69,
-      "last_date": "2026-11-26"
+      "current": 232.38,
+      "baseline": 311.8825,
+      "z_score": -0.6,
+      "last_date": "2026-11-29"
     },
     {
       "sid": "BAMLH0A0HYM2",
