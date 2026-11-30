@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-11-30T18:32:23",
+  "scan_date": "2026-11-30T19:02:44",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -423,18 +423,6 @@
     }
   ],
   "oil": {
-    "brent": {
-      "label": "Brent",
-      "current": 93.24,
-      "baseline": 101.95,
-      "z_score": -0.5,
-      "bw_spread": -17.21
-    },
-    "inv": {
-      "latest_mbbl": 692371.0,
-      "wow_chg_pct": -0.26,
-      "surprise": -0.04
-    },
     "level": 0,
     "reasons": []
   },
