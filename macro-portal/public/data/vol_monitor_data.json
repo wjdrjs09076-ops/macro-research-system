@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-11-30T15:02:16",
+  "scan_date": "2026-11-30T15:32:05",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -394,6 +394,20 @@
       "sector": "KOSPI"
     },
     {
+      "ticker": "XLE",
+      "current_rv": 23.1,
+      "baseline_rv": 22.7,
+      "z_score": 0.06,
+      "vrp": 0.0249,
+      "beta_30d": 0.072,
+      "consec_vol": 5,
+      "excess_10d": -0.47,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.07, 5d consec vol",
+      "sector": "Energy / Oil"
+    },
+    {
       "ticker": "CL=F",
       "current_rv": 36.7,
       "baseline_rv": 57.3,
@@ -451,10 +465,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.73,
-      "baseline": 2.8986,
-      "z_score": -3.63,
-      "last_date": "2026-11-26"
+      "current": 3.714,
+      "baseline": 2.9022,
+      "z_score": -3.45,
+      "last_date": "2026-11-27"
     },
     {
       "sid": "T10Y2Y",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 12,
   "high_count": 6
 }
