@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-11-30T13:02:33",
+  "scan_date": "2026-11-30T13:31:55",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -14,20 +14,6 @@
       "label": "HIGH",
       "reason": "vol z=4.8, VRP=-0.114, 5d consec vol",
       "sector": "S&P 500 Futures"
-    },
-    {
-      "ticker": "XLK",
-      "current_rv": 68.2,
-      "baseline_rv": 28.2,
-      "z_score": 3.89,
-      "vrp": -0.2199,
-      "beta_30d": 1.843,
-      "consec_vol": 5,
-      "excess_10d": -3.67,
-      "level": 3,
-      "label": "HIGH",
-      "reason": "vol z=3.9, VRP=-0.220, beta=1.84, 5d consec vol",
-      "sector": "Technology"
     },
     {
       "ticker": "EEM",
@@ -196,6 +182,20 @@
       "label": "ALERT",
       "reason": "vol z=1.8, VRP=-0.079, beta=0.38, 5d consec vol",
       "sector": "FTSE 250 (UK 내수)"
+    },
+    {
+      "ticker": "XLF",
+      "current_rv": 22.4,
+      "baseline_rv": 14.6,
+      "z_score": 1.66,
+      "vrp": -0.029,
+      "beta_30d": 0.548,
+      "consec_vol": 5,
+      "excess_10d": 1.92,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.55, 5d consec vol",
+      "sector": "Financials / Banking"
     },
     {
       "ticker": "^FTSE",
@@ -472,6 +472,6 @@
   ],
   "china": [],
   "flagged_count": 29,
-  "alert_count": 12,
-  "high_count": 6
+  "alert_count": 11,
+  "high_count": 5
 }
