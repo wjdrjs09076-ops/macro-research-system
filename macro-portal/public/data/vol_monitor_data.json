@@ -1,18 +1,18 @@
 {
-  "scan_date": "2026-11-30T00:38:49",
+  "scan_date": "2026-11-30T09:39:52",
   "etf_signals": [
     {
       "ticker": "ES=F",
-      "current_rv": 35.6,
-      "baseline_rv": 13.1,
-      "z_score": 4.71,
+      "current_rv": 35.3,
+      "baseline_rv": 13.0,
+      "z_score": 4.8,
       "vrp": -0.1143,
       "beta_30d": 0.99,
       "consec_vol": 5,
       "excess_10d": -0.24,
       "level": 3,
       "label": "HIGH",
-      "reason": "vol z=4.7, VRP=-0.114, 5d consec vol",
+      "reason": "vol z=4.8, VRP=-0.114, 5d consec vol",
       "sector": "S&P 500 Futures"
     },
     {
@@ -212,20 +212,6 @@
       "sector": "Financials / Banking"
     },
     {
-      "ticker": "GC=F",
-      "current_rv": 43.1,
-      "baseline_rv": 26.3,
-      "z_score": 1.53,
-      "vrp": -0.1212,
-      "beta_30d": 0.673,
-      "consec_vol": 5,
-      "excess_10d": -2.56,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "VRP=-0.121, beta=0.67, 5d consec vol",
-      "sector": "Gold Futures"
-    },
-    {
       "ticker": "^FTSE",
       "current_rv": 18.3,
       "baseline_rv": 11.9,
@@ -254,6 +240,20 @@
       "sector": "Defense / Aerospace"
     },
     {
+      "ticker": "GC=F",
+      "current_rv": 41.2,
+      "baseline_rv": 26.3,
+      "z_score": 1.36,
+      "vrp": -0.1212,
+      "beta_30d": 0.673,
+      "consec_vol": 5,
+      "excess_10d": -2.56,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.121, beta=0.67, 5d consec vol",
+      "sector": "Gold Futures"
+    },
+    {
       "ticker": "^N225",
       "current_rv": 41.4,
       "baseline_rv": 30.7,
@@ -269,9 +269,9 @@
     },
     {
       "ticker": "ZN=F",
-      "current_rv": 5.8,
+      "current_rv": 5.9,
       "baseline_rv": 4.6,
-      "z_score": 1.05,
+      "z_score": 1.14,
       "vrp": 0.0,
       "beta_30d": -0.108,
       "consec_vol": 5,
@@ -409,9 +409,9 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 36.9,
+      "current_rv": 36.7,
       "baseline_rv": 57.3,
-      "z_score": -0.85,
+      "z_score": -0.86,
       "vrp": 0.0987,
       "beta_30d": -0.844,
       "consec_vol": 0,
