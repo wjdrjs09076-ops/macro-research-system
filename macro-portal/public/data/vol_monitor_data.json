@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-01T16:02:34",
+  "scan_date": "2026-12-01T16:32:30",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -423,18 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 87.75,
-      "baseline": 91.92,
-      "z_score": -0.36,
-      "bw_spread": -9.65
-    },
-    "inv": {
-      "latest_mbbl": 692371.0,
-      "wow_chg_pct": -0.26,
-      "surprise": -0.04
-    },
     "level": 0,
     "reasons": []
   },
@@ -458,10 +446,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.714,
-      "baseline": 2.9025,
-      "z_score": -3.44,
-      "last_date": "2026-11-27"
+      "current": 3.708,
+      "baseline": 2.9055,
+      "z_score": -3.35,
+      "last_date": "2026-11-30"
     },
     {
       "sid": "T10Y2Y",
