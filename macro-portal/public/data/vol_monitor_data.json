@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-01T15:32:14",
+  "scan_date": "2026-12-01T16:02:34",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -423,6 +423,18 @@
     }
   ],
   "oil": {
+    "wti": {
+      "label": "WTI",
+      "current": 87.75,
+      "baseline": 91.92,
+      "z_score": -0.36,
+      "bw_spread": -9.65
+    },
+    "inv": {
+      "latest_mbbl": 692371.0,
+      "wow_chg_pct": -0.26,
+      "surprise": -0.04
+    },
     "level": 0,
     "reasons": []
   },
