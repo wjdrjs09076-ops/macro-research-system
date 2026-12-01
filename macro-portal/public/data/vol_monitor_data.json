@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-01T18:32:17",
+  "scan_date": "2026-12-01T19:02:28",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -182,6 +182,20 @@
       "label": "ALERT",
       "reason": "vol z=1.9, VRP=-0.084, beta=0.38, 5d consec vol",
       "sector": "FTSE 250 (UK 내수)"
+    },
+    {
+      "ticker": "XLV",
+      "current_rv": 24.4,
+      "baseline_rv": 17.1,
+      "z_score": 1.8,
+      "vrp": -0.0336,
+      "beta_30d": 0.369,
+      "consec_vol": 5,
+      "excess_10d": -0.22,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "vol z=1.8, beta=0.37, 5d consec vol",
+      "sector": "Healthcare"
     },
     {
       "ticker": "^N225",
@@ -409,12 +423,24 @@
     }
   ],
   "oil": {
+    "wti": {
+      "label": "WTI",
+      "current": 87.75,
+      "baseline": 91.92,
+      "z_score": -0.36,
+      "bw_spread": -9.65
+    },
     "brent": {
       "label": "Brent",
       "current": 93.24,
       "baseline": 101.95,
       "z_score": -0.5,
       "bw_spread": -17.21
+    },
+    "inv": {
+      "latest_mbbl": 692371.0,
+      "wow_chg_pct": -0.26,
+      "surprise": -0.04
     },
     "level": 0,
     "reasons": []
@@ -459,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 13,
   "high_count": 6
 }
