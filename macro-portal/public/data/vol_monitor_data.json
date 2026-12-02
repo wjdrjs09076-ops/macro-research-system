@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-02T19:02:31",
+  "scan_date": "2026-12-02T19:32:42",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -380,6 +380,20 @@
       "sector": "China Large-Cap"
     },
     {
+      "ticker": "^KS11",
+      "current_rv": 70.2,
+      "baseline_rv": 59.2,
+      "z_score": 0.45,
+      "vrp": -0.0974,
+      "beta_30d": 0.644,
+      "consec_vol": 5,
+      "excess_10d": 4.09,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.097, beta=0.64, 5d consec vol",
+      "sector": "KOSPI"
+    },
+    {
       "ticker": "XLE",
       "current_rv": 22.8,
       "baseline_rv": 22.9,
@@ -452,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 12,
   "high_count": 5
 }
