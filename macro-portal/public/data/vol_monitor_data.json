@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-02T13:32:28",
+  "scan_date": "2026-12-02T14:02:34",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -224,20 +224,6 @@
       "label": "WATCH",
       "reason": "VRP=-0.118, 5d consec vol",
       "sector": "Japan (MSCI)"
-    },
-    {
-      "ticker": "GC=F",
-      "current_rv": 41.7,
-      "baseline_rv": 25.8,
-      "z_score": 1.59,
-      "vrp": -0.1523,
-      "beta_30d": 0.682,
-      "consec_vol": 5,
-      "excess_10d": -5.79,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "VRP=-0.152, beta=0.68, 5d consec vol",
-      "sector": "Gold Futures"
     },
     {
       "ticker": "XLF",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
+  "flagged_count": 29,
   "alert_count": 12,
   "high_count": 5
 }
