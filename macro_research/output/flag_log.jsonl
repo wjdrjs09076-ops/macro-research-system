@@ -445,3 +445,15 @@
 {"ts": "2026-12-01T12:03:33", "ticker": "MCHI", "level": 2, "z_score": 1.95, "vrp": -0.0647, "reason": "vol z=1.9, VRP=-0.065, beta=0.38, 5d consec vol"}
 {"ts": "2026-12-01T12:03:33", "ticker": "EWJ", "level": 2, "z_score": 1.89, "vrp": -0.1012, "reason": "vol z=1.9, VRP=-0.101, 5d consec vol"}
 {"ts": "2026-12-01T12:03:33", "ticker": "^FTMC", "level": 2, "z_score": 1.85, "vrp": -0.0838, "reason": "vol z=1.9, VRP=-0.084, beta=0.38, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "ES=F", "level": 3, "z_score": 4.39, "vrp": -0.1553, "reason": "vol z=4.4, VRP=-0.155, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "XLK", "level": 3, "z_score": 3.69, "vrp": -0.2902, "reason": "vol z=3.7, VRP=-0.290, beta=1.84, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "EEM", "level": 3, "z_score": 3.15, "vrp": -0.2379, "reason": "vol z=3.2, VRP=-0.238, beta=1.44, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "SOXX", "level": 3, "z_score": 3.0, "vrp": -0.4232, "reason": "vol z=3.0, VRP=-0.423, beta=2.88, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "XLC", "level": 3, "z_score": 2.93, "vrp": -0.1142, "reason": "vol z=2.9, VRP=-0.114, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "TLT", "level": 2, "z_score": 2.51, "vrp": -0.0197, "reason": "vol z=2.5, beta=-0.11, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "XLY", "level": 2, "z_score": 2.32, "vrp": -0.1128, "reason": "vol z=2.3, VRP=-0.113, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "XLI", "level": 2, "z_score": 2.29, "vrp": -0.114, "reason": "vol z=2.3, VRP=-0.114, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "000001.SS", "level": 2, "z_score": 2.13, "vrp": -0.0576, "reason": "vol z=2.1, VRP=-0.058, beta=0.26"}
+{"ts": "2026-12-02T11:10:38", "ticker": "XLB", "level": 2, "z_score": 2.1, "vrp": -0.0926, "reason": "vol z=2.1, VRP=-0.093, beta=0.63, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "MCHI", "level": 2, "z_score": 1.88, "vrp": -0.073, "reason": "vol z=1.9, VRP=-0.073, beta=0.38, 5d consec vol"}
+{"ts": "2026-12-02T11:10:38", "ticker": "^STOXX50E", "level": 2, "z_score": 1.81, "vrp": -0.1012, "reason": "vol z=1.8, VRP=-0.101, beta=0.54, 5d consec vol"}
