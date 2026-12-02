@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-02T20:02:08",
+  "scan_date": "2026-12-02T20:31:48",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -432,10 +432,10 @@
     },
     "brent": {
       "label": "Brent",
-      "current": 93.24,
-      "baseline": 101.95,
-      "z_score": -0.5,
-      "bw_spread": -17.21
+      "current": 95.54,
+      "baseline": 101.73,
+      "z_score": -0.36,
+      "bw_spread": -14.93
     },
     "inv": {
       "latest_mbbl": 692371.0,
