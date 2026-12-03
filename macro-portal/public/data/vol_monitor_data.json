@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-03T13:02:22",
+  "scan_date": "2026-12-03T13:32:02",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -140,20 +140,6 @@
       "label": "WATCH",
       "reason": "vol z=2.2, beta=-0.12, 5d consec vol",
       "sector": "10Y Treasury Futures"
-    },
-    {
-      "ticker": "000001.SS",
-      "current_rv": 25.5,
-      "baseline_rv": 15.1,
-      "z_score": 2.14,
-      "vrp": -0.0633,
-      "beta_30d": 0.264,
-      "consec_vol": 4,
-      "excess_10d": 1.31,
-      "level": 2,
-      "label": "ALERT",
-      "reason": "vol z=2.1, VRP=-0.063, beta=0.26",
-      "sector": "Shanghai Composite"
     },
     {
       "ticker": "XLB",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
-  "alert_count": 11,
+  "flagged_count": 29,
+  "alert_count": 10,
   "high_count": 5
 }
