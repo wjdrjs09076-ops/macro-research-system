@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-03T14:31:54",
+  "scan_date": "2026-12-03T15:02:46",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -112,6 +112,20 @@
       "label": "ALERT",
       "reason": "vol z=2.2, VRP=-0.118, 5d consec vol",
       "sector": "Industrials"
+    },
+    {
+      "ticker": "XLY",
+      "current_rv": 33.4,
+      "baseline_rv": 19.9,
+      "z_score": 2.19,
+      "vrp": -0.1159,
+      "beta_30d": 0.906,
+      "consec_vol": 5,
+      "excess_10d": 2.69,
+      "level": 2,
+      "label": "ALERT",
+      "reason": "vol z=2.2, VRP=-0.116, 5d consec vol",
+      "sector": "Consumer Discretionary"
     },
     {
       "ticker": "ZN=F",
@@ -409,13 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 85.13,
-      "baseline": 92.03,
-      "z_score": -0.61,
-      "bw_spread": -11.85
-    },
     "brent": {
       "label": "Brent",
       "current": 95.54,
@@ -471,7 +478,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
-  "alert_count": 10,
+  "flagged_count": 30,
+  "alert_count": 11,
   "high_count": 5
 }
