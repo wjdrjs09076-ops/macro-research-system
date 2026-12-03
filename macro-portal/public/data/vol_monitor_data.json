@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-03T16:32:28",
+  "scan_date": "2026-12-03T17:02:04",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -56,20 +56,6 @@
       "label": "HIGH",
       "reason": "vol z=3.0, VRP=-0.453, beta=2.88, 5d consec vol",
       "sector": "Semiconductors"
-    },
-    {
-      "ticker": "XLC",
-      "current_rv": 31.3,
-      "baseline_rv": 17.2,
-      "z_score": 2.65,
-      "vrp": -0.1082,
-      "beta_30d": 0.716,
-      "consec_vol": 5,
-      "excess_10d": 4.02,
-      "level": 3,
-      "label": "HIGH",
-      "reason": "vol z=2.6, VRP=-0.108, 5d consec vol",
-      "sector": "Communication"
     },
     {
       "ticker": "TLT",
@@ -423,6 +409,25 @@
     }
   ],
   "oil": {
+    "wti": {
+      "label": "WTI",
+      "current": 85.13,
+      "baseline": 92.03,
+      "z_score": -0.61,
+      "bw_spread": -11.85
+    },
+    "brent": {
+      "label": "Brent",
+      "current": 95.54,
+      "baseline": 101.89,
+      "z_score": -0.37,
+      "bw_spread": -14.93
+    },
+    "inv": {
+      "latest_mbbl": 692652.0,
+      "wow_chg_pct": 0.04,
+      "surprise": 0.24
+    },
     "level": 0,
     "reasons": []
   },
@@ -466,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
-  "alert_count": 11,
-  "high_count": 5
+  "flagged_count": 29,
+  "alert_count": 10,
+  "high_count": 4
 }
