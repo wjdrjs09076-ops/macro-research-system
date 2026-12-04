@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-04T19:02:09",
+  "scan_date": "2026-12-04T19:31:55",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -310,6 +310,20 @@
       "sector": "Gold"
     },
     {
+      "ticker": "^KS11",
+      "current_rv": 71.0,
+      "baseline_rv": 59.1,
+      "z_score": 0.49,
+      "vrp": -0.1285,
+      "beta_30d": 0.65,
+      "consec_vol": 5,
+      "excess_10d": 7.73,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.129, beta=0.65, 5d consec vol",
+      "sector": "KOSPI"
+    },
+    {
       "ticker": "EWU",
       "current_rv": 18.8,
       "baseline_rv": 16.1,
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 10,
   "high_count": 5
 }
