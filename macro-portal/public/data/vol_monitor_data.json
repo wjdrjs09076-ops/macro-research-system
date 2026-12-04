@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-04T15:02:16",
+  "scan_date": "2026-12-04T15:31:52",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -56,20 +56,6 @@
       "label": "HIGH",
       "reason": "vol z=3.1, VRP=-0.243, beta=1.45, 5d consec vol",
       "sector": "Emerging Markets"
-    },
-    {
-      "ticker": "XLC",
-      "current_rv": 33.3,
-      "baseline_rv": 17.3,
-      "z_score": 3.03,
-      "vrp": -0.1175,
-      "beta_30d": 0.725,
-      "consec_vol": 5,
-      "excess_10d": 1.61,
-      "level": 3,
-      "label": "HIGH",
-      "reason": "vol z=3.0, VRP=-0.117, 5d consec vol",
-      "sector": "Communication"
     },
     {
       "ticker": "TLT",
@@ -465,10 +451,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.608,
-      "baseline": 2.913,
-      "z_score": -2.76,
-      "last_date": "2026-12-02"
+      "current": 3.55,
+      "baseline": 2.9166,
+      "z_score": -2.46,
+      "last_date": "2026-12-03"
     },
     {
       "sid": "T10Y2Y",
@@ -485,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
-  "alert_count": 10,
-  "high_count": 5
+  "flagged_count": 29,
+  "alert_count": 9,
+  "high_count": 4
 }
