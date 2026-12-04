@@ -468,3 +468,12 @@
 {"ts": "2026-12-03T13:02:22", "ticker": "000001.SS", "level": 2, "z_score": 2.14, "vrp": -0.0633, "reason": "vol z=2.1, VRP=-0.063, beta=0.26"}
 {"ts": "2026-12-03T13:02:22", "ticker": "XLB", "level": 2, "z_score": 1.93, "vrp": -0.092, "reason": "vol z=1.9, VRP=-0.092, beta=0.63, 5d consec vol"}
 {"ts": "2026-12-03T13:02:22", "ticker": "^STOXX50E", "level": 2, "z_score": 1.86, "vrp": -0.1017, "reason": "vol z=1.9, VRP=-0.102, beta=0.55, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "ES=F", "level": 3, "z_score": 4.05, "vrp": -0.1577, "reason": "vol z=4.0, VRP=-0.158, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "XLK", "level": 3, "z_score": 3.63, "vrp": -0.3027, "reason": "vol z=3.6, VRP=-0.303, beta=1.84, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "SOXX", "level": 3, "z_score": 3.08, "vrp": -0.4517, "reason": "vol z=3.1, VRP=-0.452, beta=2.89, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "EEM", "level": 3, "z_score": 3.06, "vrp": -0.2426, "reason": "vol z=3.1, VRP=-0.243, beta=1.45, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "XLC", "level": 3, "z_score": 3.03, "vrp": -0.1175, "reason": "vol z=3.0, VRP=-0.117, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "XLI", "level": 2, "z_score": 2.15, "vrp": -0.1179, "reason": "vol z=2.2, VRP=-0.118, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "XLY", "level": 2, "z_score": 2.06, "vrp": -0.1088, "reason": "vol z=2.1, VRP=-0.109, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "XLB", "level": 2, "z_score": 1.93, "vrp": -0.0883, "reason": "vol z=1.9, VRP=-0.088, beta=0.63, 5d consec vol"}
+{"ts": "2026-12-04T08:29:30", "ticker": "^STOXX50E", "level": 2, "z_score": 1.8, "vrp": -0.1008, "reason": "vol z=1.8, VRP=-0.101, beta=0.54, 5d consec vol"}
