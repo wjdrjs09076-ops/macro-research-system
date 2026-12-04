@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-04T17:32:11",
+  "scan_date": "2026-12-04T18:02:17",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -338,6 +338,20 @@
       "sector": "UK (MSCI)"
     },
     {
+      "ticker": "^FTSE",
+      "current_rv": 14.0,
+      "baseline_rv": 12.0,
+      "z_score": 0.47,
+      "vrp": -0.0206,
+      "beta_30d": 0.288,
+      "consec_vol": 5,
+      "excess_10d": 0.36,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.29, 5d consec vol",
+      "sector": "FTSE 100"
+    },
+    {
       "ticker": "FXI",
       "current_rv": 20.9,
       "baseline_rv": 19.0,
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 10,
   "high_count": 5
 }
