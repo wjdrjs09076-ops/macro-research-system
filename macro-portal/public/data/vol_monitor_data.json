@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-04T08:29:30",
+  "scan_date": "2026-12-04T13:02:19",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -98,6 +98,20 @@
       "label": "ALERT",
       "reason": "vol z=2.2, VRP=-0.118, 5d consec vol",
       "sector": "Industrials"
+    },
+    {
+      "ticker": "000001.SS",
+      "current_rv": 25.4,
+      "baseline_rv": 15.1,
+      "z_score": 2.12,
+      "vrp": -0.0679,
+      "beta_30d": 0.269,
+      "consec_vol": 5,
+      "excess_10d": 0.77,
+      "level": 2,
+      "label": "ALERT",
+      "reason": "vol z=2.1, VRP=-0.068, beta=0.27, 5d consec vol",
+      "sector": "Shanghai Composite"
     },
     {
       "ticker": "ZN=F",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
-  "alert_count": 9,
+  "flagged_count": 30,
+  "alert_count": 10,
   "high_count": 5
 }
