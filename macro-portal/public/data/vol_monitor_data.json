@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-05T08:17:11",
+  "scan_date": "2026-12-05T17:26:11",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -70,6 +70,20 @@
       "label": "WATCH",
       "reason": "vol z=2.5, beta=-0.10, 5d consec vol",
       "sector": "Long-term Treasury"
+    },
+    {
+      "ticker": "ZN=F",
+      "current_rv": 7.3,
+      "baseline_rv": 4.7,
+      "z_score": 2.32,
+      "vrp": -0.0142,
+      "beta_30d": -0.106,
+      "consec_vol": 5,
+      "excess_10d": -1.76,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "vol z=2.3, beta=-0.11, 5d consec vol",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "XLC",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 7,
   "high_count": 4
 }
