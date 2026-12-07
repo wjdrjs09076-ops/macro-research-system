@@ -1,6 +1,20 @@
 {
-  "scan_date": "2026-12-07T03:12:04",
+  "scan_date": "2026-12-07T13:02:22",
   "etf_signals": [
+    {
+      "ticker": "ES=F",
+      "current_rv": 33.6,
+      "baseline_rv": 13.4,
+      "z_score": 3.87,
+      "vrp": -0.1186,
+      "beta_30d": 0.99,
+      "consec_vol": 5,
+      "excess_10d": -0.21,
+      "level": 3,
+      "label": "HIGH",
+      "reason": "vol z=3.9, VRP=-0.119, 5d consec vol",
+      "sector": "S&P 500 Futures"
+    },
     {
       "ticker": "XLK",
       "current_rv": 70.4,
@@ -58,18 +72,18 @@
       "sector": "Long-term Treasury"
     },
     {
-      "ticker": "ES=F",
-      "current_rv": 26.3,
-      "baseline_rv": 13.5,
-      "z_score": 2.41,
-      "vrp": -0.1186,
-      "beta_30d": 0.99,
+      "ticker": "ZN=F",
+      "current_rv": 7.3,
+      "baseline_rv": 4.7,
+      "z_score": 2.31,
+      "vrp": -0.0142,
+      "beta_30d": -0.106,
       "consec_vol": 5,
-      "excess_10d": -0.21,
-      "level": 2,
-      "label": "ALERT",
-      "reason": "vol z=2.4, VRP=-0.119, 5d consec vol",
-      "sector": "S&P 500 Futures"
+      "excess_10d": -1.76,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "vol z=2.3, beta=-0.11, 5d consec vol",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "XLC",
@@ -98,6 +112,20 @@
       "label": "ALERT",
       "reason": "vol z=2.1, VRP=-0.068, beta=0.27, 5d consec vol",
       "sector": "Shanghai Composite"
+    },
+    {
+      "ticker": "GC=F",
+      "current_rv": 41.2,
+      "baseline_rv": 25.1,
+      "z_score": 1.94,
+      "vrp": -0.1263,
+      "beta_30d": 0.652,
+      "consec_vol": 5,
+      "excess_10d": 1.03,
+      "level": 2,
+      "label": "ALERT",
+      "reason": "vol z=1.9, VRP=-0.126, beta=0.65, 5d consec vol",
+      "sector": "Gold Futures"
     },
     {
       "ticker": "XLI",
@@ -254,20 +282,6 @@
       "sector": "Euro Stoxx 50"
     },
     {
-      "ticker": "GC=F",
-      "current_rv": 30.8,
-      "baseline_rv": 25.1,
-      "z_score": 0.69,
-      "vrp": -0.1263,
-      "beta_30d": 0.652,
-      "consec_vol": 5,
-      "excess_10d": 1.03,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "VRP=-0.126, beta=0.65, 5d consec vol",
-      "sector": "Gold Futures"
-    },
-    {
       "ticker": "^FTMC",
       "current_rv": 16.0,
       "baseline_rv": 13.0,
@@ -294,20 +308,6 @@
       "label": "WATCH",
       "reason": "beta=0.55, 5d consec vol",
       "sector": "Financials / Banking"
-    },
-    {
-      "ticker": "ZN=F",
-      "current_rv": 5.3,
-      "baseline_rv": 4.7,
-      "z_score": 0.51,
-      "vrp": -0.0142,
-      "beta_30d": -0.106,
-      "consec_vol": 5,
-      "excess_10d": -1.76,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.11, 5d consec vol",
-      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "^KS11",
@@ -395,9 +395,9 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 43.7,
-      "baseline_rv": 57.3,
-      "z_score": -0.57,
+      "current_rv": 43.4,
+      "baseline_rv": 57.5,
+      "z_score": -0.58,
       "vrp": 0.0369,
       "beta_30d": -0.666,
       "consec_vol": 0,
@@ -486,6 +486,6 @@
   ],
   "china": [],
   "flagged_count": 30,
-  "alert_count": 7,
-  "high_count": 3
+  "alert_count": 8,
+  "high_count": 4
 }
