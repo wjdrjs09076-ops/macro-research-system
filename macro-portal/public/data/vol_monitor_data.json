@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-07T15:02:04",
+  "scan_date": "2026-12-07T15:31:54",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -465,10 +465,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.55,
-      "baseline": 2.9167,
-      "z_score": -2.46,
-      "last_date": "2026-12-03"
+      "current": 3.524,
+      "baseline": 2.9199,
+      "z_score": -2.31,
+      "last_date": "2026-12-04"
     },
     {
       "sid": "T10Y2Y",
