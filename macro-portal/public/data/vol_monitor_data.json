@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-07T18:31:57",
+  "scan_date": "2026-12-07T19:02:49",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -240,20 +240,6 @@
       "sector": "Defense / Aerospace"
     },
     {
-      "ticker": "XLV",
-      "current_rv": 21.6,
-      "baseline_rv": 17.2,
-      "z_score": 1.04,
-      "vrp": 0.0051,
-      "beta_30d": 0.337,
-      "consec_vol": 5,
-      "excess_10d": 2.56,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.34, 5d consec vol",
-      "sector": "Healthcare"
-    },
-    {
       "ticker": "GLD",
       "current_rv": 33.9,
       "baseline_rv": 26.5,
@@ -485,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
+  "flagged_count": 29,
   "alert_count": 8,
   "high_count": 4
 }
