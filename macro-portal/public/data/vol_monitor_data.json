@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-08T15:02:26",
+  "scan_date": "2026-12-08T15:19:23",
   "etf_signals": [
     {
       "ticker": "XLK",
@@ -70,6 +70,20 @@
       "label": "ALERT",
       "reason": "vol z=2.2, VRP=-0.074, beta=0.27, 5d consec vol",
       "sector": "Shanghai Composite"
+    },
+    {
+      "ticker": "TLT",
+      "current_rv": 14.1,
+      "baseline_rv": 9.8,
+      "z_score": 1.72,
+      "vrp": -0.0134,
+      "beta_30d": -0.105,
+      "consec_vol": 5,
+      "excess_10d": -5.56,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.11, 5d consec vol",
+      "sector": "Long-term Treasury"
     },
     {
       "ticker": "XLI",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 5,
   "high_count": 2
 }
