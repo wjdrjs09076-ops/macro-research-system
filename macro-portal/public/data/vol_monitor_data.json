@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-08T03:43:59",
+  "scan_date": "2026-12-08T13:02:09",
   "etf_signals": [
     {
       "ticker": "XLK",
@@ -31,13 +31,13 @@
     },
     {
       "ticker": "ES=F",
-      "current_rv": 27.0,
+      "current_rv": 27.2,
       "baseline_rv": 13.5,
-      "z_score": 2.55,
-      "vrp": -0.0369,
-      "beta_30d": 0.988,
+      "z_score": 2.6,
+      "vrp": -0.0388,
+      "beta_30d": 0.99,
       "consec_vol": 5,
-      "excess_10d": -0.11,
+      "excess_10d": -0.26,
       "level": 2,
       "label": "ALERT",
       "reason": "vol z=2.6, 5d consec vol",
@@ -171,16 +171,16 @@
     },
     {
       "ticker": "GC=F",
-      "current_rv": 30.7,
+      "current_rv": 31.0,
       "baseline_rv": 24.9,
-      "z_score": 0.77,
-      "vrp": -0.0201,
-      "beta_30d": 0.634,
+      "z_score": 0.8,
+      "vrp": -0.0258,
+      "beta_30d": 0.641,
       "consec_vol": 5,
-      "excess_10d": 3.7,
+      "excess_10d": 3.0,
       "level": 1,
       "label": "WATCH",
-      "reason": "beta=0.63, 5d consec vol",
+      "reason": "beta=0.64, 5d consec vol",
       "sector": "Gold Futures"
     },
     {
@@ -199,13 +199,13 @@
     },
     {
       "ticker": "ZN=F",
-      "current_rv": 5.3,
+      "current_rv": 5.4,
       "baseline_rv": 4.7,
-      "z_score": 0.53,
-      "vrp": 0.0043,
+      "z_score": 0.58,
+      "vrp": 0.0039,
       "beta_30d": -0.107,
       "consec_vol": 5,
-      "excess_10d": -5.28,
+      "excess_10d": -5.23,
       "level": 1,
       "label": "WATCH",
       "reason": "beta=-0.11, 5d consec vol",
@@ -338,20 +338,6 @@
       "sector": "Financials / Banking"
     },
     {
-      "ticker": "^FTSE",
-      "current_rv": 11.0,
-      "baseline_rv": 12.0,
-      "z_score": -0.23,
-      "vrp": 0.0129,
-      "beta_30d": 0.272,
-      "consec_vol": 4,
-      "excess_10d": -0.38,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.27",
-      "sector": "FTSE 100"
-    },
-    {
       "ticker": "FXI",
       "current_rv": 17.8,
       "baseline_rv": 18.8,
@@ -381,13 +367,13 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 44.5,
+      "current_rv": 44.1,
       "baseline_rv": 57.4,
-      "z_score": -0.54,
-      "vrp": 0.0272,
-      "beta_30d": -0.628,
+      "z_score": -0.56,
+      "vrp": 0.0288,
+      "beta_30d": -0.632,
       "consec_vol": 0,
-      "excess_10d": -7.48,
+      "excess_10d": -7.12,
       "level": 1,
       "label": "WATCH",
       "reason": "beta=-0.63",
@@ -485,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 30,
+  "flagged_count": 29,
   "alert_count": 5,
   "high_count": 2
 }
