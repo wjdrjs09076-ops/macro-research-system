@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-08T14:02:12",
+  "scan_date": "2026-12-08T14:32:09",
   "etf_signals": [
     {
       "ticker": "XLK",
@@ -453,10 +453,10 @@
       "etfs": [
         "ALL"
       ],
-      "current": 461.396,
-      "baseline": 335.091,
-      "z_score": 0.8,
-      "last_date": "2026-12-06"
+      "current": 464.586,
+      "baseline": 335.6228,
+      "z_score": 0.81,
+      "last_date": "2026-12-07"
     },
     {
       "sid": "BAMLH0A0HYM2",
