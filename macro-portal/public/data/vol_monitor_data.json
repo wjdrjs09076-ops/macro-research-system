@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-08T13:02:09",
+  "scan_date": "2026-12-08T13:31:42",
   "etf_signals": [
     {
       "ticker": "XLK",
@@ -338,6 +338,20 @@
       "sector": "Financials / Banking"
     },
     {
+      "ticker": "^FTSE",
+      "current_rv": 11.0,
+      "baseline_rv": 12.0,
+      "z_score": -0.23,
+      "vrp": 0.0129,
+      "beta_30d": 0.272,
+      "consec_vol": 4,
+      "excess_10d": -0.38,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.27",
+      "sector": "FTSE 100"
+    },
+    {
       "ticker": "FXI",
       "current_rv": 17.8,
       "baseline_rv": 18.8,
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 30,
   "alert_count": 5,
   "high_count": 2
 }
