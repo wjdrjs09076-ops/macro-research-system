@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-09T16:02:41",
+  "scan_date": "2026-12-09T16:32:15",
   "etf_signals": [
     {
       "ticker": "000001.SS",
@@ -423,12 +423,17 @@
     }
   ],
   "oil": {
-    "brent": {
-      "label": "Brent",
-      "current": 95.54,
-      "baseline": 102.56,
-      "z_score": -0.42,
-      "bw_spread": -14.93
+    "wti": {
+      "label": "WTI",
+      "current": 85.13,
+      "baseline": 92.61,
+      "z_score": -0.7,
+      "bw_spread": -11.85
+    },
+    "inv": {
+      "latest_mbbl": 692652.0,
+      "wow_chg_pct": 0.04,
+      "surprise": 0.24
     },
     "level": 0,
     "reasons": []
@@ -441,10 +446,10 @@
       "etfs": [
         "ALL"
       ],
-      "current": 464.586,
-      "baseline": 335.6228,
-      "z_score": 0.81,
-      "last_date": "2026-12-07"
+      "current": 474.494,
+      "baseline": 334.3669,
+      "z_score": 0.88,
+      "last_date": "2026-12-08"
     },
     {
       "sid": "BAMLH0A0HYM2",
