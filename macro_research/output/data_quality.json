@@ -1,14 +1,24 @@
 {
-  "generated": "2026-12-08T20:32:03+00:00",
-  "mode": "pinned",
-  "attempts": 1,
+  "generated": "2026-12-09T01:25:57+00:00",
+  "mode": "advanced",
+  "attempts": 3,
   "fetch_error": null,
   "lkg_last": "2026-12-07",
-  "fresh_last": "2026-12-07",
-  "levels_last": "2026-12-07",
-  "rows": 484,
+  "fresh_last": "2026-12-08",
+  "levels_last": "2026-12-08",
+  "rows": 485,
   "patched_from_lkg": 0,
   "filled_into_lkg": 0,
-  "suspect_gaps": [],
-  "nan_recent": {}
+  "suspect_gaps": [
+    "2026-12-08:XLRE",
+    "2026-12-08:XLC"
+  ],
+  "nan_recent": {
+    "XLRE": [
+      "2026-12-08"
+    ],
+    "XLC": [
+      "2026-12-08"
+    ]
+  }
 }
