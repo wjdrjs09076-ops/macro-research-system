@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-09T13:31:51",
+  "scan_date": "2026-12-09T14:02:29",
   "etf_signals": [
     {
       "ticker": "000001.SS",
@@ -423,24 +423,12 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 85.13,
-      "baseline": 92.61,
-      "z_score": -0.7,
-      "bw_spread": -11.85
-    },
     "brent": {
       "label": "Brent",
       "current": 95.54,
       "baseline": 102.56,
       "z_score": -0.42,
       "bw_spread": -14.93
-    },
-    "inv": {
-      "latest_mbbl": 692652.0,
-      "wow_chg_pct": 0.04,
-      "surprise": 0.24
     },
     "level": 0,
     "reasons": []
