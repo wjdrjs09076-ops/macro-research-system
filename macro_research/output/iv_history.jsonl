@@ -15692,3 +15692,14 @@
 {"ts": "2026-12-09T19:02:48", "ticker": "XLB", "iv_atm": 0.188, "iv_call": 0.1877, "iv_put": 0.1884, "strike": 51.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2282, "vrp_iv": -0.0402}
 {"ts": "2026-12-09T19:02:48", "ticker": "XLRE", "iv_atm": 0.1442, "iv_call": 0.1145, "iv_put": 0.1739, "strike": 44.0, "expiry": "2027-01-15", "dte": 37, "source": "snapshot", "rv_20d": 0.1326, "vrp_iv": 0.0116}
 {"ts": "2026-12-09T19:02:48", "ticker": "XLC", "iv_atm": 0.2348, "iv_call": 0.2251, "iv_put": 0.2444, "strike": 111.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2667, "vrp_iv": -0.0319}
+{"ts": "2026-12-09T19:32:23", "ticker": "XLK", "iv_atm": 0.3483, "iv_call": 0.3327, "iv_put": 0.364, "strike": 159.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.5291, "vrp_iv": -0.1808}
+{"ts": "2026-12-09T19:32:23", "ticker": "XLF", "iv_atm": 0.1841, "iv_call": 0.1711, "iv_put": 0.1971, "strike": 56.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.1674, "vrp_iv": 0.0167}
+{"ts": "2026-12-09T19:32:24", "ticker": "XLE", "iv_atm": 0.2309, "iv_call": 0.2146, "iv_put": 0.2473, "strike": 62.5, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.208, "vrp_iv": 0.0229}
+{"ts": "2026-12-09T19:32:25", "ticker": "XLV", "iv_atm": 0.166, "iv_call": 0.1692, "iv_put": 0.1629, "strike": 183.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2006, "vrp_iv": -0.0346}
+{"ts": "2026-12-09T19:32:25", "ticker": "XLY", "iv_atm": 0.1855, "iv_call": 0.1431, "iv_put": 0.2279, "strike": 116.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2567, "vrp_iv": -0.0712}
+{"ts": "2026-12-09T19:32:26", "ticker": "XLP", "iv_atm": 0.1603, "iv_call": 0.1022, "iv_put": 0.2183, "strike": 90.5, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.1443, "vrp_iv": 0.016}
+{"ts": "2026-12-09T19:32:27", "ticker": "XLU", "iv_atm": 0.1659, "iv_call": 0.1348, "iv_put": 0.197, "strike": 43.5, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.126, "vrp_iv": 0.0399}
+{"ts": "2026-12-09T19:32:28", "ticker": "XLI", "iv_atm": 0.1714, "iv_call": 0.1585, "iv_put": 0.1843, "strike": 167.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2558, "vrp_iv": -0.0844}
+{"ts": "2026-12-09T19:32:29", "ticker": "XLB", "iv_atm": 0.1877, "iv_call": 0.1619, "iv_put": 0.2135, "strike": 51.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2282, "vrp_iv": -0.0405}
+{"ts": "2026-12-09T19:32:29", "ticker": "XLRE", "iv_atm": 0.146, "iv_call": 0.1171, "iv_put": 0.1749, "strike": 44.0, "expiry": "2027-01-15", "dte": 37, "source": "snapshot", "rv_20d": 0.1326, "vrp_iv": 0.0134}
+{"ts": "2026-12-09T19:32:30", "ticker": "XLC", "iv_atm": 0.2327, "iv_call": 0.2207, "iv_put": 0.2447, "strike": 111.0, "expiry": "2027-01-08", "dte": 30, "source": "snapshot", "rv_20d": 0.2667, "vrp_iv": -0.034}
