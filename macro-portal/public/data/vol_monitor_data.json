@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-09T14:02:29",
+  "scan_date": "2026-12-09T14:32:14",
   "etf_signals": [
     {
       "ticker": "000001.SS",
@@ -380,20 +380,6 @@
       "sector": "Financials / Banking"
     },
     {
-      "ticker": "CL=F",
-      "current_rv": 37.2,
-      "baseline_rv": 57.4,
-      "z_score": -0.84,
-      "vrp": 0.0845,
-      "beta_30d": -0.615,
-      "consec_vol": 0,
-      "excess_10d": 2.53,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.62",
-      "sector": "WTI Crude Futures"
-    },
-    {
       "ticker": "EWU",
       "current_rv": 10.5,
       "baseline_rv": 16.0,
@@ -429,6 +415,11 @@
       "baseline": 102.56,
       "z_score": -0.42,
       "bw_spread": -14.93
+    },
+    "inv": {
+      "latest_mbbl": 692652.0,
+      "wow_chg_pct": 0.04,
+      "surprise": 0.24
     },
     "level": 0,
     "reasons": []
@@ -473,7 +464,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 26,
+  "flagged_count": 25,
   "alert_count": 1,
   "high_count": 0
 }
