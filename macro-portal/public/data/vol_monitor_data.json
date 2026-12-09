@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-09T01:25:51",
+  "scan_date": "2026-12-09T13:02:31",
   "etf_signals": [
     {
       "ticker": "000001.SS",
@@ -44,20 +44,6 @@
       "sector": "Semiconductors"
     },
     {
-      "ticker": "XLC",
-      "current_rv": 24.0,
-      "baseline_rv": 17.4,
-      "z_score": 1.23,
-      "vrp": 0.0044,
-      "beta_30d": 0.682,
-      "consec_vol": 5,
-      "excess_10d": 4.98,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.68, 5d consec vol",
-      "sector": "Communication"
-    },
-    {
       "ticker": "XLV",
       "current_rv": 21.2,
       "baseline_rv": 17.3,
@@ -89,11 +75,11 @@
       "ticker": "ZN=F",
       "current_rv": 5.4,
       "baseline_rv": 4.7,
-      "z_score": 0.57,
+      "z_score": 0.55,
       "vrp": 0.0019,
-      "beta_30d": -0.109,
+      "beta_30d": -0.108,
       "consec_vol": 5,
-      "excess_10d": -1.04,
+      "excess_10d": -0.91,
       "level": 1,
       "label": "WATCH",
       "reason": "beta=-0.11, 5d consec vol",
@@ -112,6 +98,20 @@
       "label": "WATCH",
       "reason": "beta=0.37, 5d consec vol",
       "sector": "China Broad (MSCI)"
+    },
+    {
+      "ticker": "XLC",
+      "current_rv": 19.7,
+      "baseline_rv": 17.4,
+      "z_score": 0.42,
+      "vrp": 0.0408,
+      "beta_30d": 0.714,
+      "consec_vol": 5,
+      "excess_10d": 7.37,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "5d consec vol",
+      "sector": "Communication"
     },
     {
       "ticker": "XLB",
@@ -170,17 +170,31 @@
       "sector": "Industrials"
     },
     {
-      "ticker": "GC=F",
-      "current_rv": 25.9,
-      "baseline_rv": 24.9,
-      "z_score": 0.13,
-      "vrp": 0.0152,
-      "beta_30d": 0.634,
+      "ticker": "ES=F",
+      "current_rv": 14.3,
+      "baseline_rv": 13.6,
+      "z_score": 0.14,
+      "vrp": 0.0761,
+      "beta_30d": 0.99,
       "consec_vol": 5,
-      "excess_10d": 3.18,
+      "excess_10d": -0.19,
       "level": 1,
       "label": "WATCH",
-      "reason": "beta=0.63, 5d consec vol",
+      "reason": "5d consec vol",
+      "sector": "S&P 500 Futures"
+    },
+    {
+      "ticker": "GC=F",
+      "current_rv": 25.7,
+      "baseline_rv": 24.9,
+      "z_score": 0.11,
+      "vrp": 0.0168,
+      "beta_30d": 0.638,
+      "consec_vol": 5,
+      "excess_10d": 3.71,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.64, 5d consec vol",
       "sector": "Gold Futures"
     },
     {
@@ -196,20 +210,6 @@
       "label": "WATCH",
       "reason": "beta=0.35, 5d consec vol",
       "sector": "FTSE 250 (UK 내수)"
-    },
-    {
-      "ticker": "ES=F",
-      "current_rv": 14.1,
-      "baseline_rv": 13.6,
-      "z_score": 0.1,
-      "vrp": 0.0779,
-      "beta_30d": 0.987,
-      "consec_vol": 5,
-      "excess_10d": -0.57,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "5d consec vol",
-      "sector": "S&P 500 Futures"
     },
     {
       "ticker": "^KS11",
@@ -252,6 +252,20 @@
       "label": "WATCH",
       "reason": "beta=2.47",
       "sector": "Korea (MSCI)"
+    },
+    {
+      "ticker": "^FTSE",
+      "current_rv": 11.2,
+      "baseline_rv": 12.0,
+      "z_score": -0.19,
+      "vrp": 0.0071,
+      "beta_30d": 0.265,
+      "consec_vol": 3,
+      "excess_10d": 2.35,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.26",
+      "sector": "FTSE 100"
     },
     {
       "ticker": "^HSI",
@@ -367,13 +381,13 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 37.1,
+      "current_rv": 37.2,
       "baseline_rv": 57.4,
       "z_score": -0.84,
-      "vrp": 0.0841,
-      "beta_30d": -0.617,
+      "vrp": 0.0845,
+      "beta_30d": -0.615,
       "consec_vol": 0,
-      "excess_10d": 2.29,
+      "excess_10d": 2.53,
       "level": 1,
       "label": "WATCH",
       "reason": "beta=-0.62",
@@ -423,11 +437,6 @@
       "z_score": -0.42,
       "bw_spread": -14.93
     },
-    "inv": {
-      "latest_mbbl": 692652.0,
-      "wow_chg_pct": 0.04,
-      "surprise": 0.24
-    },
     "level": 0,
     "reasons": []
   },
@@ -471,7 +480,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 26,
   "alert_count": 1,
   "high_count": 0
 }
