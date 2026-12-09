@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:32:48",
+  "generated": "2026-12-09T15:02:43",
   "audit_version": "2026-06-12-orthogonal-fdr",
   "freeze": {
     "version": "v2",
@@ -20,7 +20,6 @@
     "vol_overpriced|XLE",
     "vol_overpriced|XLF",
     "vol_overpriced|XLP",
-    "vol_overpriced|XLRE",
     "vol_overpriced|XLU"
   ],
   "rate_verdicts": [
