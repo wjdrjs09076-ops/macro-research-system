@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-09T15:02:12",
+  "scan_date": "2026-12-09T15:32:01",
   "etf_signals": [
     {
       "ticker": "000001.SS",
@@ -296,6 +296,20 @@
       "sector": "Transportation / Shipping"
     },
     {
+      "ticker": "^N225",
+      "current_rv": 28.4,
+      "baseline_rv": 31.1,
+      "z_score": -0.34,
+      "vrp": 0.0427,
+      "beta_30d": 0.737,
+      "consec_vol": 4,
+      "excess_10d": 5.19,
+      "level": 0,
+      "label": "---",
+      "reason": "",
+      "sector": "Nikkei 225"
+    },
+    {
       "ticker": "XLY",
       "current_rv": 17.8,
       "baseline_rv": 20.2,
@@ -409,13 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 85.13,
-      "baseline": 92.61,
-      "z_score": -0.7,
-      "bw_spread": -11.85
-    },
     "brent": {
       "label": "Brent",
       "current": 95.54,
