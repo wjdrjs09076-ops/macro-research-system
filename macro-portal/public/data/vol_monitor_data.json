@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-10T20:04:52",
+  "scan_date": "2026-12-10T20:31:59",
   "etf_signals": [
     {
       "ticker": "000001.SS",
@@ -394,20 +394,6 @@
       "sector": "Gold"
     },
     {
-      "ticker": "EWU",
-      "current_rv": 10.4,
-      "baseline_rv": 16.1,
-      "z_score": -1.0,
-      "vrp": 0.0607,
-      "beta_30d": 0.475,
-      "consec_vol": 2,
-      "excess_10d": 3.79,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.48",
-      "sector": "UK (MSCI)"
-    },
-    {
       "ticker": "XLE",
       "current_rv": 13.4,
       "baseline_rv": 22.9,
@@ -485,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 24,
   "alert_count": 0,
   "high_count": 0
 }
