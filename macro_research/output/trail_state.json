@@ -4,5 +4,11 @@
     "partial_done": false,
     "partial_realized": 0.0,
     "orig_cost": 670.0
+  },
+  "XLE": {
+    "peak_pnl_pct": -0.14824797843665768,
+    "partial_done": false,
+    "partial_realized": 0.0,
+    "orig_cost": 371.0
   }
 }
