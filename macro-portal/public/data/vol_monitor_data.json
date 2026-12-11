@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-11T18:02:14",
+  "scan_date": "2026-12-11T18:31:59",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -182,6 +182,20 @@
       "label": "WATCH",
       "reason": "beta=1.43",
       "sector": "Emerging Markets"
+    },
+    {
+      "ticker": "XLV",
+      "current_rv": 19.2,
+      "baseline_rv": 17.3,
+      "z_score": 0.45,
+      "vrp": 0.0232,
+      "beta_30d": 0.375,
+      "consec_vol": 4,
+      "excess_10d": -0.38,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.37",
+      "sector": "Healthcare"
     },
     {
       "ticker": "XLF",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 26,
   "alert_count": 0,
   "high_count": 0
 }
