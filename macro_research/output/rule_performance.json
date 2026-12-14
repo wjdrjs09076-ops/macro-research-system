@@ -72,11 +72,11 @@
   "co_crash_cluster|straddle": {
     "multiplier": 1.0,
     "killed": false,
-    "trades": 1,
-    "cohorts": 1,
+    "trades": 2,
+    "cohorts": 2,
     "win_rate": 0.0,
-    "avg_pnl_pct": -0.4655,
-    "avg_pnl_pct_eff": -0.4655,
-    "total_pnl": -215.0
+    "avg_pnl_pct": -0.5178,
+    "avg_pnl_pct_eff": -0.5178,
+    "total_pnl": -469.0
   }
 }
