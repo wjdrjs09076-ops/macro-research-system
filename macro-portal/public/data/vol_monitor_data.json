@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-14T20:02:24",
+  "scan_date": "2026-12-14T20:32:21",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -42,6 +42,20 @@
       "label": "WATCH",
       "reason": "beta=0.14",
       "sector": "Energy / Oil"
+    },
+    {
+      "ticker": "SOXX",
+      "current_rv": 69.6,
+      "baseline_rv": 51.6,
+      "z_score": 0.82,
+      "vrp": 0.0845,
+      "beta_30d": 2.781,
+      "consec_vol": 5,
+      "excess_10d": 3.78,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=2.78, 5d consec vol",
+      "sector": "Semiconductors"
     },
     {
       "ticker": "XLC",
@@ -409,13 +423,6 @@
     }
   ],
   "oil": {
-    "brent": {
-      "label": "Brent",
-      "current": 98.63,
-      "baseline": 102.77,
-      "z_score": -0.25,
-      "bw_spread": -10.77
-    },
     "inv": {
       "latest_mbbl": 691627.0,
       "wow_chg_pct": -0.15,
@@ -464,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 26,
   "alert_count": 0,
   "high_count": 0
 }
