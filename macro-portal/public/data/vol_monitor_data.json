@@ -1,11 +1,11 @@
 {
-  "scan_date": "2026-12-13T08:28:31",
+  "scan_date": "2026-12-14T00:04:23",
   "etf_signals": [
     {
       "ticker": "XLB",
       "current_rv": 24.7,
       "baseline_rv": 17.9,
-      "z_score": 1.31,
+      "z_score": 1.32,
       "vrp": -0.0133,
       "beta_30d": 0.694,
       "consec_vol": 5,
@@ -19,7 +19,7 @@
       "ticker": "XLI",
       "current_rv": 26.7,
       "baseline_rv": 18.6,
-      "z_score": 1.25,
+      "z_score": 1.24,
       "vrp": -0.0242,
       "beta_30d": 0.941,
       "consec_vol": 5,
@@ -46,7 +46,7 @@
     {
       "ticker": "SOXX",
       "current_rv": 69.6,
-      "baseline_rv": 51.5,
+      "baseline_rv": 51.6,
       "z_score": 0.82,
       "vrp": 0.0845,
       "beta_30d": 2.781,
@@ -72,24 +72,10 @@
       "sector": "Communication"
     },
     {
-      "ticker": "ES=F",
-      "current_rv": 18.3,
-      "baseline_rv": 13.9,
-      "z_score": 0.73,
-      "vrp": 0.0502,
-      "beta_30d": 0.989,
-      "consec_vol": 5,
-      "excess_10d": -0.12,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "5d consec vol",
-      "sector": "S&P 500 Futures"
-    },
-    {
       "ticker": "XLK",
       "current_rv": 37.6,
       "baseline_rv": 29.5,
-      "z_score": 0.67,
+      "z_score": 0.66,
       "vrp": 0.0781,
       "beta_30d": 1.809,
       "consec_vol": 5,
@@ -100,10 +86,24 @@
       "sector": "Technology"
     },
     {
+      "ticker": "ES=F",
+      "current_rv": 18.0,
+      "baseline_rv": 14.0,
+      "z_score": 0.64,
+      "vrp": 0.0502,
+      "beta_30d": 0.989,
+      "consec_vol": 5,
+      "excess_10d": -0.12,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "5d consec vol",
+      "sector": "S&P 500 Futures"
+    },
+    {
       "ticker": "GLD",
       "current_rv": 30.0,
-      "baseline_rv": 26.1,
-      "z_score": 0.57,
+      "baseline_rv": 26.0,
+      "z_score": 0.58,
       "vrp": -0.0069,
       "beta_30d": 0.642,
       "consec_vol": 3,
@@ -145,7 +145,7 @@
       "ticker": "XLV",
       "current_rv": 19.0,
       "baseline_rv": 17.4,
-      "z_score": 0.39,
+      "z_score": 0.38,
       "vrp": 0.016,
       "beta_30d": 0.376,
       "consec_vol": 4,
@@ -154,6 +154,20 @@
       "label": "WATCH",
       "reason": "beta=0.38",
       "sector": "Healthcare"
+    },
+    {
+      "ticker": "ZN=F",
+      "current_rv": 5.2,
+      "baseline_rv": 4.8,
+      "z_score": 0.38,
+      "vrp": 0.004,
+      "beta_30d": -0.095,
+      "consec_vol": 5,
+      "excess_10d": 3.33,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.10, 5d consec vol",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "EWU",
@@ -170,23 +184,9 @@
       "sector": "UK (MSCI)"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 5.0,
-      "baseline_rv": 4.8,
-      "z_score": 0.2,
-      "vrp": 0.0045,
-      "beta_30d": -0.096,
-      "consec_vol": 5,
-      "excess_10d": 3.22,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.10, 5d consec vol",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "EEM",
       "current_rv": 30.4,
-      "baseline_rv": 29.2,
+      "baseline_rv": 29.3,
       "z_score": 0.12,
       "vrp": 0.0546,
       "beta_30d": 1.43,
@@ -256,8 +256,8 @@
     {
       "ticker": "^KS11",
       "current_rv": 56.2,
-      "baseline_rv": 59.3,
-      "z_score": -0.12,
+      "baseline_rv": 59.4,
+      "z_score": -0.13,
       "vrp": 0.0132,
       "beta_30d": 0.5,
       "consec_vol": 3,
@@ -271,7 +271,7 @@
       "ticker": "^N225",
       "current_rv": 29.9,
       "baseline_rv": 31.3,
-      "z_score": -0.16,
+      "z_score": -0.17,
       "vrp": 0.0508,
       "beta_30d": 0.583,
       "consec_vol": 1,
@@ -284,8 +284,8 @@
     {
       "ticker": "EWY",
       "current_rv": 62.1,
-      "baseline_rv": 65.5,
-      "z_score": -0.17,
+      "baseline_rv": 65.6,
+      "z_score": -0.18,
       "vrp": 0.0447,
       "beta_30d": 2.386,
       "consec_vol": 2,
@@ -311,7 +311,7 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 43.8,
+      "current_rv": 44.0,
       "baseline_rv": 57.4,
       "z_score": -0.56,
       "vrp": 0.0268,
@@ -327,7 +327,7 @@
       "ticker": "XLY",
       "current_rv": 16.5,
       "baseline_rv": 20.5,
-      "z_score": -0.61,
+      "z_score": -0.62,
       "vrp": 0.0843,
       "beta_30d": 0.901,
       "consec_vol": 2,
@@ -341,7 +341,7 @@
       "ticker": "FXI",
       "current_rv": 15.8,
       "baseline_rv": 18.7,
-      "z_score": -0.69,
+      "z_score": -0.68,
       "vrp": 0.0248,
       "beta_30d": 0.248,
       "consec_vol": 0,
@@ -369,7 +369,7 @@
       "ticker": "^FTMC",
       "current_rv": 9.7,
       "baseline_rv": 13.2,
-      "z_score": -0.75,
+      "z_score": -0.76,
       "vrp": 0.0298,
       "beta_30d": 0.347,
       "consec_vol": 3,
@@ -395,12 +395,12 @@
     },
     {
       "ticker": "GC=F",
-      "current_rv": 17.9,
-      "baseline_rv": 24.9,
-      "z_score": -0.93,
+      "current_rv": 17.7,
+      "baseline_rv": 25.0,
+      "z_score": -0.95,
       "vrp": 0.0805,
       "beta_30d": 0.623,
-      "consec_vol": 2,
+      "consec_vol": 1,
       "excess_10d": 6.03,
       "level": 1,
       "label": "WATCH",
@@ -410,8 +410,8 @@
     {
       "ticker": "^HSI",
       "current_rv": 11.4,
-      "baseline_rv": 18.7,
-      "z_score": -1.57,
+      "baseline_rv": 18.6,
+      "z_score": -1.56,
       "vrp": 0.0518,
       "beta_30d": -0.019,
       "consec_vol": 0,
@@ -426,14 +426,14 @@
     "wti": {
       "label": "WTI",
       "current": 84.42,
-      "baseline": 92.82,
+      "baseline": 92.83,
       "z_score": -0.81,
       "bw_spread": -11.45
     },
     "brent": {
       "label": "Brent",
       "current": 98.63,
-      "baseline": 102.73,
+      "baseline": 102.77,
       "z_score": -0.25,
       "bw_spread": -10.77
     },
@@ -466,8 +466,8 @@
         "XLF"
       ],
       "current": 3.638,
-      "baseline": 2.931,
-      "z_score": -2.6,
+      "baseline": 2.9315,
+      "z_score": -2.59,
       "last_date": "2026-12-10"
     },
     {
@@ -479,7 +479,7 @@
         "TLT"
       ],
       "current": 0.166,
-      "baseline": 0.4561,
+      "baseline": 0.455,
       "z_score": -2.24,
       "last_date": "2026-12-11"
     }
