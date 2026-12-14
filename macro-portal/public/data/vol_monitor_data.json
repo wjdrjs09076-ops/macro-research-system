@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-14T19:32:33",
+  "scan_date": "2026-12-14T20:02:24",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -42,20 +42,6 @@
       "label": "WATCH",
       "reason": "beta=0.14",
       "sector": "Energy / Oil"
-    },
-    {
-      "ticker": "SOXX",
-      "current_rv": 69.6,
-      "baseline_rv": 51.6,
-      "z_score": 0.82,
-      "vrp": 0.0845,
-      "beta_30d": 2.781,
-      "consec_vol": 5,
-      "excess_10d": 3.78,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=2.78, 5d consec vol",
-      "sector": "Semiconductors"
     },
     {
       "ticker": "XLC",
@@ -210,6 +196,20 @@
       "label": "---",
       "reason": "",
       "sector": "Defense / Aerospace"
+    },
+    {
+      "ticker": "000001.SS",
+      "current_rv": 14.6,
+      "baseline_rv": 14.9,
+      "z_score": -0.06,
+      "vrp": 0.0277,
+      "beta_30d": 0.246,
+      "consec_vol": 5,
+      "excess_10d": 3.81,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.25, 5d consec vol",
+      "sector": "Shanghai Composite"
     },
     {
       "ticker": "XLF",
@@ -409,12 +409,17 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 84.42,
-      "baseline": 92.83,
-      "z_score": -0.81,
-      "bw_spread": -11.45
+    "brent": {
+      "label": "Brent",
+      "current": 98.63,
+      "baseline": 102.77,
+      "z_score": -0.25,
+      "bw_spread": -10.77
+    },
+    "inv": {
+      "latest_mbbl": 691627.0,
+      "wow_chg_pct": -0.15,
+      "surprise": 0.05
     },
     "level": 0,
     "reasons": []
