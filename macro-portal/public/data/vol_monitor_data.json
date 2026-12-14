@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-14T00:04:23",
+  "scan_date": "2026-12-14T13:02:53",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -72,6 +72,20 @@
       "sector": "Communication"
     },
     {
+      "ticker": "ES=F",
+      "current_rv": 18.3,
+      "baseline_rv": 13.9,
+      "z_score": 0.73,
+      "vrp": 0.0502,
+      "beta_30d": 0.989,
+      "consec_vol": 5,
+      "excess_10d": -0.12,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "5d consec vol",
+      "sector": "S&P 500 Futures"
+    },
+    {
       "ticker": "XLK",
       "current_rv": 37.6,
       "baseline_rv": 29.5,
@@ -84,20 +98,6 @@
       "label": "WATCH",
       "reason": "beta=1.81, 5d consec vol",
       "sector": "Technology"
-    },
-    {
-      "ticker": "ES=F",
-      "current_rv": 18.0,
-      "baseline_rv": 14.0,
-      "z_score": 0.64,
-      "vrp": 0.0502,
-      "beta_30d": 0.989,
-      "consec_vol": 5,
-      "excess_10d": -0.12,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "5d consec vol",
-      "sector": "S&P 500 Futures"
     },
     {
       "ticker": "GLD",
@@ -156,20 +156,6 @@
       "sector": "Healthcare"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 5.2,
-      "baseline_rv": 4.8,
-      "z_score": 0.38,
-      "vrp": 0.004,
-      "beta_30d": -0.095,
-      "consec_vol": 5,
-      "excess_10d": 3.33,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.10, 5d consec vol",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "EWU",
       "current_rv": 18.2,
       "baseline_rv": 16.0,
@@ -182,6 +168,20 @@
       "label": "WATCH",
       "reason": "beta=0.52",
       "sector": "UK (MSCI)"
+    },
+    {
+      "ticker": "ZN=F",
+      "current_rv": 5.1,
+      "baseline_rv": 4.8,
+      "z_score": 0.29,
+      "vrp": 0.004,
+      "beta_30d": -0.095,
+      "consec_vol": 5,
+      "excess_10d": 3.33,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.10, 5d consec vol",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "EEM",
@@ -311,9 +311,9 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 44.0,
-      "baseline_rv": 57.4,
-      "z_score": -0.56,
+      "current_rv": 43.8,
+      "baseline_rv": 57.5,
+      "z_score": -0.57,
       "vrp": 0.0268,
       "beta_30d": -0.628,
       "consec_vol": 0,
@@ -395,12 +395,12 @@
     },
     {
       "ticker": "GC=F",
-      "current_rv": 17.7,
-      "baseline_rv": 25.0,
-      "z_score": -0.95,
+      "current_rv": 17.9,
+      "baseline_rv": 24.9,
+      "z_score": -0.93,
       "vrp": 0.0805,
       "beta_30d": 0.623,
-      "consec_vol": 1,
+      "consec_vol": 2,
       "excess_10d": 6.03,
       "level": 1,
       "label": "WATCH",
@@ -423,25 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 84.42,
-      "baseline": 92.83,
-      "z_score": -0.81,
-      "bw_spread": -11.45
-    },
-    "brent": {
-      "label": "Brent",
-      "current": 98.63,
-      "baseline": 102.77,
-      "z_score": -0.25,
-      "bw_spread": -10.77
-    },
-    "inv": {
-      "latest_mbbl": 691627.0,
-      "wow_chg_pct": -0.15,
-      "surprise": 0.05
-    },
     "level": 0,
     "reasons": []
   },
