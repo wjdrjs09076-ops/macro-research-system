@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-14T19:02:52",
+  "scan_date": "2026-12-14T19:32:33",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -210,20 +210,6 @@
       "label": "---",
       "reason": "",
       "sector": "Defense / Aerospace"
-    },
-    {
-      "ticker": "000001.SS",
-      "current_rv": 14.6,
-      "baseline_rv": 14.9,
-      "z_score": -0.06,
-      "vrp": 0.0277,
-      "beta_30d": 0.246,
-      "consec_vol": 5,
-      "excess_10d": 3.81,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.25, 5d consec vol",
-      "sector": "Shanghai Composite"
     },
     {
       "ticker": "XLF",
@@ -473,7 +459,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 26,
+  "flagged_count": 25,
   "alert_count": 0,
   "high_count": 0
 }
