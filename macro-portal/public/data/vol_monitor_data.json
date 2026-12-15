@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-15T16:02:26",
+  "scan_date": "2026-12-15T16:32:38",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -126,20 +126,6 @@
       "label": "WATCH",
       "reason": "beta=1.78, 5d consec vol",
       "sector": "Technology"
-    },
-    {
-      "ticker": "ES=F",
-      "current_rv": 17.9,
-      "baseline_rv": 14.0,
-      "z_score": 0.62,
-      "vrp": 0.0679,
-      "beta_30d": 0.988,
-      "consec_vol": 5,
-      "excess_10d": -0.05,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "5d consec vol",
-      "sector": "S&P 500 Futures"
     },
     {
       "ticker": "EWU",
@@ -423,17 +409,12 @@
     }
   ],
   "oil": {
-    "brent": {
-      "label": "Brent",
-      "current": 98.63,
-      "baseline": 102.77,
-      "z_score": -0.25,
-      "bw_spread": -10.77
-    },
-    "inv": {
-      "latest_mbbl": 691627.0,
-      "wow_chg_pct": -0.15,
-      "surprise": 0.05
+    "wti": {
+      "label": "WTI",
+      "current": 84.42,
+      "baseline": 92.83,
+      "z_score": -0.81,
+      "bw_spread": -11.45
     },
     "level": 0,
     "reasons": []
@@ -478,7 +459,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 26,
+  "flagged_count": 25,
   "alert_count": 0,
   "high_count": 0
 }
