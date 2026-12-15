@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-15T19:02:58",
+  "scan_date": "2026-12-15T19:32:25",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -196,6 +196,20 @@
       "label": "---",
       "reason": "",
       "sector": "Defense / Aerospace"
+    },
+    {
+      "ticker": "XLF",
+      "current_rv": 14.8,
+      "baseline_rv": 14.9,
+      "z_score": -0.01,
+      "vrp": 0.0378,
+      "beta_30d": 0.596,
+      "consec_vol": 3,
+      "excess_10d": -0.86,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.60",
+      "sector": "Financials / Banking"
     },
     {
       "ticker": "EWJ",
@@ -409,6 +423,11 @@
     }
   ],
   "oil": {
+    "inv": {
+      "latest_mbbl": 691627.0,
+      "wow_chg_pct": -0.15,
+      "surprise": 0.05
+    },
     "level": 0,
     "reasons": []
   },
@@ -452,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 26,
   "alert_count": 0,
   "high_count": 0
 }
