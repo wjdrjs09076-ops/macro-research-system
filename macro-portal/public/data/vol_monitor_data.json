@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-15T15:02:44",
+  "scan_date": "2026-12-15T15:32:09",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -168,6 +168,20 @@
       "label": "WATCH",
       "reason": "beta=0.40",
       "sector": "Healthcare"
+    },
+    {
+      "ticker": "ZN=F",
+      "current_rv": 5.1,
+      "baseline_rv": 4.8,
+      "z_score": 0.31,
+      "vrp": 0.0028,
+      "beta_30d": -0.091,
+      "consec_vol": 5,
+      "excess_10d": 5.28,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.09, 5d consec vol",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "XAR",
@@ -409,12 +423,24 @@
     }
   ],
   "oil": {
+    "wti": {
+      "label": "WTI",
+      "current": 84.42,
+      "baseline": 92.83,
+      "z_score": -0.81,
+      "bw_spread": -11.45
+    },
     "brent": {
       "label": "Brent",
       "current": 98.63,
       "baseline": 102.77,
       "z_score": -0.25,
       "bw_spread": -10.77
+    },
+    "inv": {
+      "latest_mbbl": 691627.0,
+      "wow_chg_pct": -0.15,
+      "surprise": 0.05
     },
     "level": 0,
     "reasons": []
@@ -459,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 26,
   "alert_count": 0,
   "high_count": 0
 }
