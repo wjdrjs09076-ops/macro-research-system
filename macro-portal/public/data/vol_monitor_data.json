@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-15T13:02:45",
+  "scan_date": "2026-12-15T13:32:33",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -98,20 +98,6 @@
       "label": "WATCH",
       "reason": "beta=-0.11, 5d consec vol",
       "sector": "Long-term Treasury"
-    },
-    {
-      "ticker": "XTN",
-      "current_rv": 32.3,
-      "baseline_rv": 26.2,
-      "z_score": 0.67,
-      "vrp": -0.0326,
-      "beta_30d": 0.926,
-      "consec_vol": 3,
-      "excess_10d": 0.76,
-      "level": 0,
-      "label": "---",
-      "reason": "",
-      "sector": "Transportation / Shipping"
     },
     {
       "ticker": "XLK",
