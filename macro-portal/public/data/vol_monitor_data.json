@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-16T16:32:31",
+  "scan_date": "2026-12-16T16:57:26",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -182,6 +182,20 @@
       "label": "WATCH",
       "reason": "beta=0.61",
       "sector": "Financials / Banking"
+    },
+    {
+      "ticker": "^FTSE",
+      "current_rv": 12.2,
+      "baseline_rv": 12.2,
+      "z_score": -0.01,
+      "vrp": 0.0044,
+      "beta_30d": 0.297,
+      "consec_vol": 1,
+      "excess_10d": 5.34,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.30",
+      "sector": "FTSE 100"
     },
     {
       "ticker": "^N225",
@@ -409,6 +423,11 @@
     }
   ],
   "oil": {
+    "inv": {
+      "latest_mbbl": 691627.0,
+      "wow_chg_pct": -0.15,
+      "surprise": 0.05
+    },
     "level": 0,
     "reasons": []
   },
@@ -452,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 26,
   "alert_count": 0,
   "high_count": 0
 }
