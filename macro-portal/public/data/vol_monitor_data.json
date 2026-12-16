@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-16T15:02:51",
+  "scan_date": "2026-12-16T15:32:38",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -430,18 +430,6 @@
       "z_score": -0.81,
       "bw_spread": -11.45
     },
-    "brent": {
-      "label": "Brent",
-      "current": 98.63,
-      "baseline": 102.77,
-      "z_score": -0.25,
-      "bw_spread": -10.77
-    },
-    "inv": {
-      "latest_mbbl": 691627.0,
-      "wow_chg_pct": -0.15,
-      "surprise": 0.05
-    },
     "level": 0,
     "reasons": []
   },
@@ -465,10 +453,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.732,
-      "baseline": 2.9381,
-      "z_score": -2.85,
-      "last_date": "2026-12-14"
+      "current": 3.794,
+      "baseline": 2.9408,
+      "z_score": -3.03,
+      "last_date": "2026-12-15"
     },
     {
       "sid": "T10Y2Y",
