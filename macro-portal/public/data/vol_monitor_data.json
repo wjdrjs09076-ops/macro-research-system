@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-16T19:32:21",
+  "scan_date": "2026-12-16T20:02:52",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -423,11 +423,6 @@
     }
   ],
   "oil": {
-    "inv": {
-      "latest_mbbl": 691627.0,
-      "wow_chg_pct": -0.15,
-      "surprise": 0.05
-    },
     "level": 0,
     "reasons": []
   },
