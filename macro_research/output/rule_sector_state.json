@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T20:33:08",
+  "generated": "2026-12-16T14:33:06",
   "audit_version": "2026-06-12-orthogonal-fdr",
   "freeze": {
     "version": "v2",
@@ -17,7 +17,6 @@
     "rate_victim|XLRE",
     "rate_victim|XLU",
     "rate_victim|XLY",
-    "vol_overpriced|XLF",
     "vol_overpriced|XLP"
   ],
   "rate_verdicts": [
@@ -28,11 +27,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": 0.0026,
-        "t": 2.45,
-        "q_fdr": 0.0454
+        "delta_ctrl": 0.0027,
+        "t": 2.49,
+        "q_fdr": 0.0428
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -41,11 +40,11 @@
       "verdict": "ALIVE",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": 0.0026,
-        "t": 2.45,
-        "q_fdr": 0.0454
+        "delta_ctrl": 0.0027,
+        "t": 2.49,
+        "q_fdr": 0.0428
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -54,11 +53,11 @@
       "verdict": "KILLED",
       "controlled": false,
       "evidence": {
-        "delta_ctrl": 0.0033,
+        "delta_ctrl": 0.0032,
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -67,11 +66,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": -0.0016,
-        "t": -1.69,
-        "q_fdr": 0.1759
+        "delta_ctrl": -0.0017,
+        "t": -1.72,
+        "q_fdr": 0.1713
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -80,11 +79,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": -0.0016,
-        "t": -1.69,
-        "q_fdr": 0.1759
+        "delta_ctrl": -0.0017,
+        "t": -1.72,
+        "q_fdr": 0.1713
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -97,7 +96,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -106,11 +105,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": 0.001,
-        "t": 0.68,
-        "q_fdr": 0.6046
+        "delta_ctrl": 0.0009,
+        "t": 0.64,
+        "q_fdr": 0.6199
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -119,11 +118,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": 0.001,
-        "t": 0.68,
-        "q_fdr": 0.6046
+        "delta_ctrl": 0.0009,
+        "t": 0.64,
+        "q_fdr": 0.6199
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -136,7 +135,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -146,10 +145,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0009,
-        "t": -0.69,
-        "q_fdr": 0.6046
+        "t": -0.74,
+        "q_fdr": 0.6199
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -159,10 +158,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0009,
-        "t": -0.69,
-        "q_fdr": 0.6046
+        "t": -0.74,
+        "q_fdr": 0.6199
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -175,7 +174,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -185,10 +184,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0032,
-        "t": -3.31,
-        "q_fdr": 0.0069
+        "t": -3.32,
+        "q_fdr": 0.0066
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -198,10 +197,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0032,
-        "t": -3.31,
-        "q_fdr": 0.0069
+        "t": -3.32,
+        "q_fdr": 0.0066
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -214,7 +213,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -224,10 +223,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.003,
-        "t": -2.52,
-        "q_fdr": 0.0425
+        "t": -2.57,
+        "q_fdr": 0.0405
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -237,10 +236,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.003,
-        "t": -2.52,
-        "q_fdr": 0.0425
+        "t": -2.57,
+        "q_fdr": 0.0405
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -253,7 +252,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -263,10 +262,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0034,
-        "t": -2.84,
-        "q_fdr": 0.0199
+        "t": -2.86,
+        "q_fdr": 0.0186
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -276,10 +275,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0034,
-        "t": -2.84,
-        "q_fdr": 0.0199
+        "t": -2.86,
+        "q_fdr": 0.0186
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -292,7 +291,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -302,10 +301,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": 0.0006,
-        "t": 0.69,
-        "q_fdr": 0.6046
+        "t": 0.65,
+        "q_fdr": 0.6199
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -315,10 +314,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": 0.0006,
-        "t": 0.69,
-        "q_fdr": 0.6046
+        "t": 0.65,
+        "q_fdr": 0.6199
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -331,7 +330,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -340,11 +339,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": -0.0018,
-        "t": -1.64,
-        "q_fdr": 0.1848
+        "delta_ctrl": -0.0019,
+        "t": -1.7,
+        "q_fdr": 0.1721
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -353,11 +352,11 @@
       "verdict": "KILLED",
       "controlled": true,
       "evidence": {
-        "delta_ctrl": -0.0018,
-        "t": -1.64,
-        "q_fdr": 0.1848
+        "delta_ctrl": -0.0019,
+        "t": -1.7,
+        "q_fdr": 0.1721
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -370,7 +369,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -381,9 +380,9 @@
       "evidence": {
         "delta_ctrl": -0.0037,
         "t": -3.53,
-        "q_fdr": 0.0037
+        "q_fdr": 0.0036
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -394,9 +393,9 @@
       "evidence": {
         "delta_ctrl": -0.0037,
         "t": -3.53,
-        "q_fdr": 0.0037
+        "q_fdr": 0.0036
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -409,7 +408,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_victim",
@@ -419,10 +418,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0019,
-        "t": -1.89,
-        "q_fdr": 0.1302
+        "t": -1.88,
+        "q_fdr": 0.1391
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -432,10 +431,10 @@
       "controlled": true,
       "evidence": {
         "delta_ctrl": -0.0019,
-        "t": -1.89,
-        "q_fdr": 0.1302
+        "t": -1.88,
+        "q_fdr": 0.1391
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     },
     {
       "rule": "rate_beneficiary",
@@ -448,7 +447,7 @@
         "t": null,
         "q_fdr": null
       },
-      "judged": "2026-12-15"
+      "judged": "2026-12-16"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-16T14:02:28",
+  "scan_date": "2026-12-16T14:32:37",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -84,20 +84,6 @@
       "label": "WATCH",
       "reason": "beta=0.20",
       "sector": "Energy / Oil"
-    },
-    {
-      "ticker": "XTN",
-      "current_rv": 31.0,
-      "baseline_rv": 26.2,
-      "z_score": 0.52,
-      "vrp": -0.0131,
-      "beta_30d": 0.945,
-      "consec_vol": 4,
-      "excess_10d": -1.16,
-      "level": 0,
-      "label": "---",
-      "reason": "",
-      "sector": "Transportation / Shipping"
     },
     {
       "ticker": "SOXX",
@@ -430,18 +416,6 @@
       "z_score": -0.81,
       "bw_spread": -11.45
     },
-    "brent": {
-      "label": "Brent",
-      "current": 98.63,
-      "baseline": 102.77,
-      "z_score": -0.25,
-      "bw_spread": -10.77
-    },
-    "inv": {
-      "latest_mbbl": 691627.0,
-      "wow_chg_pct": -0.15,
-      "surprise": 0.05
-    },
     "level": 0,
     "reasons": []
   },
@@ -453,10 +427,10 @@
       "etfs": [
         "ALL"
       ],
-      "current": 504.692,
-      "baseline": 336.41,
-      "z_score": 1.04,
-      "last_date": "2026-12-14"
+      "current": 446.682,
+      "baseline": 337.4776,
+      "z_score": 0.67,
+      "last_date": "2026-12-15"
     },
     {
       "sid": "BAMLH0A0HYM2",
