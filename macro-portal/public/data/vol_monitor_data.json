@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-17T16:52:11",
+  "scan_date": "2026-12-17T17:02:41",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -212,6 +212,20 @@
       "sector": "Healthcare"
     },
     {
+      "ticker": "^N225",
+      "current_rv": 28.6,
+      "baseline_rv": 31.6,
+      "z_score": -0.35,
+      "vrp": 0.0497,
+      "beta_30d": 0.504,
+      "consec_vol": 0,
+      "excess_10d": 1.65,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.50",
+      "sector": "Nikkei 225"
+    },
+    {
       "ticker": "EWJ",
       "current_rv": 20.0,
       "baseline_rv": 23.0,
@@ -409,25 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 82.86,
-      "baseline": 92.58,
-      "z_score": -0.94,
-      "bw_spread": -11.41
-    },
-    "brent": {
-      "label": "Brent",
-      "current": 93.33,
-      "baseline": 102.7,
-      "z_score": -0.57,
-      "bw_spread": -13.47
-    },
-    "inv": {
-      "latest_mbbl": 685589.0,
-      "wow_chg_pct": -0.87,
-      "surprise": -0.57
-    },
     "level": 0,
     "reasons": []
   },
@@ -471,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 27,
+  "flagged_count": 28,
   "alert_count": 0,
   "high_count": 0
 }
