@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-17T17:32:22",
+  "scan_date": "2026-12-17T18:02:53",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -423,25 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 82.86,
-      "baseline": 92.58,
-      "z_score": -0.94,
-      "bw_spread": -11.41
-    },
-    "brent": {
-      "label": "Brent",
-      "current": 93.33,
-      "baseline": 102.7,
-      "z_score": -0.57,
-      "bw_spread": -13.47
-    },
-    "inv": {
-      "latest_mbbl": 685589.0,
-      "wow_chg_pct": -0.87,
-      "surprise": -0.57
-    },
     "level": 0,
     "reasons": []
   },
