@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-17T16:02:54",
+  "scan_date": "2026-12-17T16:32:33",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -310,20 +310,6 @@
       "sector": "FTSE 100"
     },
     {
-      "ticker": "MCHI",
-      "current_rv": 16.0,
-      "baseline_rv": 19.0,
-      "z_score": -0.6,
-      "vrp": 0.0293,
-      "beta_30d": 0.408,
-      "consec_vol": 1,
-      "excess_10d": 3.4,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.41",
-      "sector": "China Broad (MSCI)"
-    },
-    {
       "ticker": "^FTMC",
       "current_rv": 9.5,
       "baseline_rv": 13.4,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 28,
+  "flagged_count": 27,
   "alert_count": 0,
   "high_count": 0
 }
