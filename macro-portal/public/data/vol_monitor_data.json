@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-17T15:32:32",
+  "scan_date": "2026-12-17T16:02:54",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -268,6 +268,20 @@
       "sector": "Korea (MSCI)"
     },
     {
+      "ticker": "TLT",
+      "current_rv": 8.5,
+      "baseline_rv": 9.9,
+      "z_score": -0.54,
+      "vrp": 0.0259,
+      "beta_30d": -0.112,
+      "consec_vol": 3,
+      "excess_10d": 8.17,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.11",
+      "sector": "Long-term Treasury"
+    },
+    {
       "ticker": "^KS11",
       "current_rv": 46.5,
       "baseline_rv": 59.9,
@@ -409,13 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 82.86,
-      "baseline": 92.58,
-      "z_score": -0.94,
-      "bw_spread": -11.41
-    },
     "level": 0,
     "reasons": []
   },
@@ -459,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 27,
+  "flagged_count": 28,
   "alert_count": 0,
   "high_count": 0
 }
