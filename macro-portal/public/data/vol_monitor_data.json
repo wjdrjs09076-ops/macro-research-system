@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-17T14:02:47",
+  "scan_date": "2026-12-17T14:32:23",
   "etf_signals": [
     {
       "ticker": "XLB",
@@ -14,20 +14,6 @@
       "label": "WATCH",
       "reason": "5d consec vol",
       "sector": "Materials"
-    },
-    {
-      "ticker": "SOXX",
-      "current_rv": 72.3,
-      "baseline_rv": 52.8,
-      "z_score": 0.85,
-      "vrp": 0.0682,
-      "beta_30d": 2.731,
-      "consec_vol": 5,
-      "excess_10d": 3.86,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=2.73, 5d consec vol",
-      "sector": "Semiconductors"
     },
     {
       "ticker": "XLI",
@@ -434,10 +420,10 @@
       "etfs": [
         "ALL"
       ],
-      "current": 446.682,
-      "baseline": 337.4776,
-      "z_score": 0.67,
-      "last_date": "2026-12-15"
+      "current": 470.186,
+      "baseline": 337.2066,
+      "z_score": 0.82,
+      "last_date": "2026-12-16"
     },
     {
       "sid": "BAMLH0A0HYM2",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 28,
+  "flagged_count": 27,
   "alert_count": 0,
   "high_count": 0
 }
