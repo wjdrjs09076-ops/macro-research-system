@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-18T20:31:53",
+  "scan_date": "2026-12-18T22:20:19",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -423,25 +423,6 @@
     }
   ],
   "oil": {
-    "wti": {
-      "label": "WTI",
-      "current": 82.86,
-      "baseline": 92.62,
-      "z_score": -0.94,
-      "bw_spread": -11.41
-    },
-    "brent": {
-      "label": "Brent",
-      "current": 93.33,
-      "baseline": 102.77,
-      "z_score": -0.58,
-      "bw_spread": -13.47
-    },
-    "inv": {
-      "latest_mbbl": 685589.0,
-      "wow_chg_pct": -0.87,
-      "surprise": -0.57
-    },
     "level": 0,
     "reasons": []
   },
@@ -478,10 +459,10 @@
         "XLF",
         "TLT"
       ],
-      "current": 0.164,
-      "baseline": 0.4461,
-      "z_score": -2.16,
-      "last_date": "2026-12-17"
+      "current": 0.17,
+      "baseline": 0.4448,
+      "z_score": -2.09,
+      "last_date": "2026-12-18"
     }
   ],
   "china": [],
