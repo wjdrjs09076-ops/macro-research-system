@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-18T20:02:15",
+  "scan_date": "2026-12-18T20:31:53",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -42,6 +42,20 @@
       "label": "WATCH",
       "reason": "beta=0.38, 5d consec vol",
       "sector": "Energy / Oil"
+    },
+    {
+      "ticker": "XLK",
+      "current_rv": 49.1,
+      "baseline_rv": 30.3,
+      "z_score": 1.41,
+      "vrp": -0.0902,
+      "beta_30d": 1.816,
+      "consec_vol": 5,
+      "excess_10d": 2.07,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.090, beta=1.82, 5d consec vol",
+      "sector": "Technology"
     },
     {
       "ticker": "XLI",
@@ -471,7 +485,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 27,
+  "flagged_count": 28,
   "alert_count": 1,
   "high_count": 0
 }
