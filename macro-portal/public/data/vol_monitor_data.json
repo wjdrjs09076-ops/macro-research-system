@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-18T17:31:52",
+  "scan_date": "2026-12-18T18:02:19",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -112,20 +112,6 @@
       "label": "WATCH",
       "reason": "beta=0.67, 5d consec vol",
       "sector": "Communication"
-    },
-    {
-      "ticker": "XTN",
-      "current_rv": 32.5,
-      "baseline_rv": 26.2,
-      "z_score": 0.69,
-      "vrp": -0.0664,
-      "beta_30d": 0.86,
-      "consec_vol": 5,
-      "excess_10d": -5.34,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "VRP=-0.066, 5d consec vol",
-      "sector": "Transportation / Shipping"
     },
     {
       "ticker": "EWJ",
@@ -485,7 +471,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 28,
+  "flagged_count": 27,
   "alert_count": 1,
   "high_count": 0
 }
