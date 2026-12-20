@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-20T06:00:23",
+  "scan_date": "2026-12-20T11:58:47",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -168,6 +168,20 @@
       "label": "WATCH",
       "reason": "beta=0.47, 5d consec vol",
       "sector": "UK (MSCI)"
+    },
+    {
+      "ticker": "XLY",
+      "current_rv": 23.1,
+      "baseline_rv": 20.9,
+      "z_score": 0.32,
+      "vrp": -0.0265,
+      "beta_30d": 0.809,
+      "consec_vol": 2,
+      "excess_10d": -2.19,
+      "level": 0,
+      "label": "---",
+      "reason": "",
+      "sector": "Consumer Discretionary"
     },
     {
       "ticker": "TLT",
