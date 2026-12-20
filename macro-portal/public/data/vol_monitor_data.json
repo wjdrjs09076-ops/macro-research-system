@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-20T11:58:47",
+  "scan_date": "2026-12-20T17:11:36",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -296,20 +296,6 @@
       "sector": "FTSE 250 (UK 내수)"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 4.1,
-      "baseline_rv": 4.8,
-      "z_score": -0.6,
-      "vrp": 0.0072,
-      "beta_30d": -0.107,
-      "consec_vol": 1,
-      "excess_10d": -0.19,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.11",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "CL=F",
       "current_rv": 43.2,
       "baseline_rv": 57.6,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 28,
   "alert_count": 2,
   "high_count": 0
 }
