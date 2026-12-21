@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-21T20:32:14",
+  "scan_date": "2026-12-21T22:57:34",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -126,20 +126,6 @@
       "label": "WATCH",
       "reason": "VRP=-0.097, 5d consec vol",
       "sector": "Transportation / Shipping"
-    },
-    {
-      "ticker": "EWJ",
-      "current_rv": 27.8,
-      "baseline_rv": 23.2,
-      "z_score": 0.56,
-      "vrp": -0.069,
-      "beta_30d": 1.022,
-      "consec_vol": 2,
-      "excess_10d": -2.19,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "VRP=-0.069",
-      "sector": "Japan (MSCI)"
     },
     {
       "ticker": "GLD",
@@ -459,14 +445,14 @@
         "XLF",
         "TLT"
       ],
-      "current": 0.17,
-      "baseline": 0.4439,
-      "z_score": -2.09,
-      "last_date": "2026-12-18"
+      "current": 0.174,
+      "baseline": 0.4426,
+      "z_score": -2.03,
+      "last_date": "2026-12-21"
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 28,
   "alert_count": 1,
   "high_count": 0
 }
