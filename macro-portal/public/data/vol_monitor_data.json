@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-21T00:18:48",
+  "scan_date": "2026-12-21T06:06:33",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -17,16 +17,16 @@
     },
     {
       "ticker": "ES=F",
-      "current_rv": 28.0,
-      "baseline_rv": 14.5,
-      "z_score": 1.94,
+      "current_rv": 25.9,
+      "baseline_rv": 14.4,
+      "z_score": 1.66,
       "vrp": -0.0842,
       "beta_30d": 0.967,
       "consec_vol": 5,
       "excess_10d": -1.48,
-      "level": 2,
-      "label": "ALERT",
-      "reason": "vol z=1.9, VRP=-0.084, 5d consec vol",
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.084, 5d consec vol",
       "sector": "S&P 500 Futures"
     },
     {
@@ -240,20 +240,6 @@
       "sector": "FTSE 100"
     },
     {
-      "ticker": "GC=F",
-      "current_rv": 24.8,
-      "baseline_rv": 25.2,
-      "z_score": -0.05,
-      "vrp": 0.0264,
-      "beta_30d": 0.661,
-      "consec_vol": 4,
-      "excess_10d": -3.08,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.66",
-      "sector": "Gold Futures"
-    },
-    {
       "ticker": "^STOXX50E",
       "current_rv": 16.2,
       "baseline_rv": 16.6,
@@ -266,6 +252,20 @@
       "label": "WATCH",
       "reason": "beta=0.55",
       "sector": "Euro Stoxx 50"
+    },
+    {
+      "ticker": "GC=F",
+      "current_rv": 24.6,
+      "baseline_rv": 25.2,
+      "z_score": -0.06,
+      "vrp": 0.0264,
+      "beta_30d": 0.661,
+      "consec_vol": 3,
+      "excess_10d": -3.08,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.66",
+      "sector": "Gold Futures"
     },
     {
       "ticker": "^N225",
@@ -297,9 +297,9 @@
     },
     {
       "ticker": "CL=F",
-      "current_rv": 42.0,
-      "baseline_rv": 57.7,
-      "z_score": -0.66,
+      "current_rv": 43.0,
+      "baseline_rv": 57.8,
+      "z_score": -0.62,
       "vrp": 0.0494,
       "beta_30d": -0.071,
       "consec_vol": 0,
@@ -311,12 +311,12 @@
     },
     {
       "ticker": "ZN=F",
-      "current_rv": 4.1,
+      "current_rv": 4.0,
       "baseline_rv": 4.8,
-      "z_score": -0.67,
+      "z_score": -0.69,
       "vrp": 0.0083,
       "beta_30d": -0.105,
-      "consec_vol": 0,
+      "consec_vol": 1,
       "excess_10d": -0.07,
       "level": 1,
       "label": "WATCH",
@@ -467,6 +467,6 @@
   ],
   "china": [],
   "flagged_count": 29,
-  "alert_count": 2,
+  "alert_count": 1,
   "high_count": 0
 }
