@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-21T19:31:46",
+  "scan_date": "2026-12-21T20:02:11",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -310,20 +310,6 @@
       "sector": "WTI Crude Futures"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 4.0,
-      "baseline_rv": 4.8,
-      "z_score": -0.69,
-      "vrp": 0.0083,
-      "beta_30d": -0.105,
-      "consec_vol": 1,
-      "excess_10d": -0.07,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.11",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "EWY",
       "current_rv": 52.2,
       "baseline_rv": 66.9,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 28,
   "alert_count": 1,
   "high_count": 0
 }
