@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-21T14:32:14",
+  "scan_date": "2026-12-21T15:02:04",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -366,20 +366,6 @@
       "sector": "Healthcare"
     },
     {
-      "ticker": "MCHI",
-      "current_rv": 14.7,
-      "baseline_rv": 19.1,
-      "z_score": -0.88,
-      "vrp": 0.0184,
-      "beta_30d": 0.46,
-      "consec_vol": 0,
-      "excess_10d": 0.63,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.46",
-      "sector": "China Broad (MSCI)"
-    },
-    {
       "ticker": "^KS11",
       "current_rv": 37.4,
       "baseline_rv": 60.5,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 28,
   "alert_count": 1,
   "high_count": 0
 }
