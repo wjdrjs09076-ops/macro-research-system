@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-22T20:32:08",
+  "scan_date": "2026-12-22T23:28:38",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -268,20 +268,6 @@
       "sector": "Consumer Discretionary"
     },
     {
-      "ticker": "^N225",
-      "current_rv": 30.3,
-      "baseline_rv": 31.9,
-      "z_score": -0.2,
-      "vrp": 0.0075,
-      "beta_30d": 0.707,
-      "consec_vol": 0,
-      "excess_10d": 1.29,
-      "level": 0,
-      "label": "---",
-      "reason": "",
-      "sector": "Nikkei 225"
-    },
-    {
       "ticker": "^FTMC",
       "current_rv": 12.1,
       "baseline_rv": 13.5,
@@ -460,9 +446,9 @@
         "TLT"
       ],
       "current": 0.174,
-      "baseline": 0.4417,
-      "z_score": -2.03,
-      "last_date": "2026-12-21"
+      "baseline": 0.4405,
+      "z_score": -2.0,
+      "last_date": "2026-12-22"
     }
   ],
   "china": [],
