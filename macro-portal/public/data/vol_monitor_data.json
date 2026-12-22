@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-22T15:32:01",
+  "scan_date": "2026-12-22T16:02:12",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -446,10 +446,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.802,
-      "baseline": 2.9539,
-      "z_score": -2.88,
-      "last_date": "2026-12-18"
+      "current": 3.746,
+      "baseline": 2.9576,
+      "z_score": -2.63,
+      "last_date": "2026-12-21"
     },
     {
       "sid": "T10Y2Y",
