@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-23T18:06:26",
+  "scan_date": "2026-12-23T18:32:09",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -126,6 +126,20 @@
       "label": "WATCH",
       "reason": "VRP=-0.054, beta=2.73, 5d consec vol",
       "sector": "Semiconductors"
+    },
+    {
+      "ticker": "EWU",
+      "current_rv": 19.7,
+      "baseline_rv": 16.3,
+      "z_score": 0.61,
+      "vrp": -0.036,
+      "beta_30d": 0.482,
+      "consec_vol": 5,
+      "excess_10d": -5.86,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.48, 5d consec vol",
+      "sector": "UK (MSCI)"
     },
     {
       "ticker": "GLD",
@@ -452,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 27,
+  "flagged_count": 28,
   "alert_count": 2,
   "high_count": 0
 }
