@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-23T15:02:20",
+  "scan_date": "2026-12-23T15:32:21",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -98,6 +98,20 @@
       "label": "WATCH",
       "reason": "VRP=-0.082, beta=1.78, 5d consec vol",
       "sector": "Technology"
+    },
+    {
+      "ticker": "XTN",
+      "current_rv": 32.0,
+      "baseline_rv": 26.1,
+      "z_score": 0.65,
+      "vrp": -0.0874,
+      "beta_30d": 0.874,
+      "consec_vol": 5,
+      "excess_10d": -4.44,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "VRP=-0.087, 5d consec vol",
+      "sector": "Transportation / Shipping"
     },
     {
       "ticker": "SOXX",
@@ -452,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 27,
+  "flagged_count": 28,
   "alert_count": 2,
   "high_count": 0
 }
