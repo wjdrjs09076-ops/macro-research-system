@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-23T20:02:03",
+  "scan_date": "2026-12-23T20:32:16",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -168,20 +168,6 @@
       "label": "WATCH",
       "reason": "VRP=-0.070",
       "sector": "Japan (MSCI)"
-    },
-    {
-      "ticker": "TLT",
-      "current_rv": 11.0,
-      "baseline_rv": 10.0,
-      "z_score": 0.38,
-      "vrp": -0.0018,
-      "beta_30d": -0.18,
-      "consec_vol": 3,
-      "excess_10d": -2.26,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.18",
-      "sector": "Long-term Treasury"
     },
     {
       "ticker": "^FTSE",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 28,
+  "flagged_count": 27,
   "alert_count": 2,
   "high_count": 0
 }
