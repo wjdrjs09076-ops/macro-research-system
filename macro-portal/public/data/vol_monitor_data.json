@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-24T14:32:00",
+  "scan_date": "2026-12-24T15:02:18",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -210,20 +210,6 @@
       "label": "WATCH",
       "reason": "beta=1.36, 5d consec vol",
       "sector": "Emerging Markets"
-    },
-    {
-      "ticker": "XAR",
-      "current_rv": 30.2,
-      "baseline_rv": 30.5,
-      "z_score": -0.03,
-      "vrp": -0.013,
-      "beta_30d": 1.091,
-      "consec_vol": 5,
-      "excess_10d": 0.39,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "5d consec vol",
-      "sector": "Defense / Aerospace"
     },
     {
       "ticker": "GC=F",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 28,
   "alert_count": 2,
   "high_count": 0
 }
