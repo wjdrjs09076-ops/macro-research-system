@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-24T20:32:06",
+  "scan_date": "2026-12-24T22:39:30",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -324,20 +324,6 @@
       "sector": "FTSE 250 (UK 내수)"
     },
     {
-      "ticker": "XLV",
-      "current_rv": 15.6,
-      "baseline_rv": 17.8,
-      "z_score": -0.55,
-      "vrp": 0.0076,
-      "beta_30d": 0.266,
-      "consec_vol": 0,
-      "excess_10d": -3.57,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.27",
-      "sector": "Healthcare"
-    },
-    {
       "ticker": "^KS11",
       "current_rv": 40.2,
       "baseline_rv": 60.1,
@@ -459,14 +445,14 @@
         "XLF",
         "TLT"
       ],
-      "current": 0.17,
-      "baseline": 0.4378,
-      "z_score": -2.01,
-      "last_date": "2026-12-23"
+      "current": 0.172,
+      "baseline": 0.4367,
+      "z_score": -1.98,
+      "last_date": "2026-12-24"
     }
   ],
   "china": [],
-  "flagged_count": 29,
+  "flagged_count": 28,
   "alert_count": 2,
   "high_count": 0
 }
