@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-25T02:57:22",
+  "scan_date": "2026-12-25T10:11:43",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -341,11 +341,11 @@
       "ticker": "ZN=F",
       "current_rv": 3.5,
       "baseline_rv": 4.9,
-      "z_score": -1.16,
-      "vrp": 0.0089,
+      "z_score": -1.18,
+      "vrp": 0.009,
       "beta_30d": -0.113,
       "consec_vol": 0,
-      "excess_10d": -6.12,
+      "excess_10d": -6.15,
       "level": 1,
       "label": "WATCH",
       "reason": "beta=-0.11",
@@ -378,6 +378,20 @@
       "label": "WATCH",
       "reason": "beta=2.00",
       "sector": "Korea (MSCI)"
+    },
+    {
+      "ticker": "GLD",
+      "current_rv": 17.3,
+      "baseline_rv": 25.9,
+      "z_score": -1.29,
+      "vrp": 0.07,
+      "beta_30d": 0.63,
+      "consec_vol": 4,
+      "excess_10d": -7.15,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.63",
+      "sector": "Gold"
     },
     {
       "ticker": "XLV",
@@ -452,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 24,
+  "flagged_count": 25,
   "alert_count": 1,
   "high_count": 0
 }
