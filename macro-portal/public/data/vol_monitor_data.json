@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-25T15:02:29",
+  "scan_date": "2026-12-25T15:32:11",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -28,20 +28,6 @@
       "label": "WATCH",
       "reason": "VRP=-0.063, 5d consec vol",
       "sector": "S&P 500 Futures"
-    },
-    {
-      "ticker": "XLF",
-      "current_rv": 17.8,
-      "baseline_rv": 14.7,
-      "z_score": 0.66,
-      "vrp": -0.0378,
-      "beta_30d": 0.579,
-      "consec_vol": 5,
-      "excess_10d": -2.48,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.58, 5d consec vol",
-      "sector": "Financials / Banking"
     },
     {
       "ticker": "SOXX",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 24,
   "alert_count": 1,
   "high_count": 0
 }
