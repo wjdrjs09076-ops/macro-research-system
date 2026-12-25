@@ -519,3 +519,4 @@
 {"ts": "2026-12-23T03:35:24", "ticker": "ES=F", "level": 2, "z_score": 2.14, "vrp": -0.0957, "reason": "vol z=2.1, VRP=-0.096, 5d consec vol"}
 {"ts": "2026-12-24T03:37:53", "ticker": "XLE", "level": 2, "z_score": 2.41, "vrp": -0.0991, "reason": "vol z=2.4, VRP=-0.099, beta=0.37, 5d consec vol"}
 {"ts": "2026-12-24T03:37:53", "ticker": "ES=F", "level": 2, "z_score": 2.14, "vrp": -0.1136, "reason": "vol z=2.1, VRP=-0.114, 5d consec vol"}
+{"ts": "2026-12-25T02:57:22", "ticker": "XLE", "level": 2, "z_score": 2.28, "vrp": -0.0985, "reason": "vol z=2.3, VRP=-0.098, beta=0.35, 5d consec vol"}
