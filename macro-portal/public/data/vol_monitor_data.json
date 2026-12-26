@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-26T02:33:22",
+  "scan_date": "2026-12-26T09:38:11",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -154,20 +154,6 @@
       "label": "WATCH",
       "reason": "5d consec vol",
       "sector": "Industrials"
-    },
-    {
-      "ticker": "^N225",
-      "current_rv": 30.9,
-      "baseline_rv": 32.0,
-      "z_score": -0.13,
-      "vrp": -0.0182,
-      "beta_30d": 0.715,
-      "consec_vol": 0,
-      "excess_10d": -4.01,
-      "level": 0,
-      "label": "---",
-      "reason": "",
-      "sector": "Nikkei 225"
     },
     {
       "ticker": "XTN",
@@ -338,6 +324,20 @@
       "sector": "Hang Seng"
     },
     {
+      "ticker": "^N225",
+      "current_rv": 22.7,
+      "baseline_rv": 31.9,
+      "z_score": -1.15,
+      "vrp": -0.0182,
+      "beta_30d": 0.715,
+      "consec_vol": 0,
+      "excess_10d": -4.01,
+      "level": 0,
+      "label": "---",
+      "reason": "",
+      "sector": "Nikkei 225"
+    },
+    {
       "ticker": "ZN=F",
       "current_rv": 3.5,
       "baseline_rv": 4.9,
@@ -409,9 +409,9 @@
     },
     {
       "ticker": "000001.SS",
-      "current_rv": 5.2,
+      "current_rv": 5.5,
       "baseline_rv": 15.5,
-      "z_score": -1.91,
+      "z_score": -1.87,
       "vrp": 0.0849,
       "beta_30d": 0.201,
       "consec_vol": 0,
