@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-27T05:11:17",
+  "scan_date": "2026-12-27T11:59:31",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -115,13 +115,13 @@
     },
     {
       "ticker": "GC=F",
-      "current_rv": 24.9,
+      "current_rv": 25.0,
       "baseline_rv": 25.1,
-      "z_score": -0.03,
-      "vrp": -0.0042,
-      "beta_30d": 0.688,
+      "z_score": -0.01,
+      "vrp": -0.0052,
+      "beta_30d": 0.69,
       "consec_vol": 5,
-      "excess_10d": -8.08,
+      "excess_10d": -7.94,
       "level": 1,
       "label": "WATCH",
       "reason": "beta=0.69, 5d consec vol",
