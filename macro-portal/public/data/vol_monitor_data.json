@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-27T11:59:31",
+  "scan_date": "2026-12-27T17:58:52",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -112,20 +112,6 @@
       "label": "WATCH",
       "reason": "beta=0.46, 5d consec vol",
       "sector": "UK (MSCI)"
-    },
-    {
-      "ticker": "GC=F",
-      "current_rv": 25.0,
-      "baseline_rv": 25.1,
-      "z_score": -0.01,
-      "vrp": -0.0052,
-      "beta_30d": 0.69,
-      "consec_vol": 5,
-      "excess_10d": -7.94,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.69, 5d consec vol",
-      "sector": "Gold Futures"
     },
     {
       "ticker": "XLB",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 24,
   "alert_count": 1,
   "high_count": 0
 }
