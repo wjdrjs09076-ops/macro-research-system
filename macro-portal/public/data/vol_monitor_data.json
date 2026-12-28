@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-28T16:32:02",
+  "scan_date": "2026-12-28T17:02:21",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -240,20 +240,6 @@
       "sector": "Long-term Treasury"
     },
     {
-      "ticker": "EEM",
-      "current_rv": 24.5,
-      "baseline_rv": 30.5,
-      "z_score": -0.6,
-      "vrp": 0.006,
-      "beta_30d": 1.339,
-      "consec_vol": 4,
-      "excess_10d": -3.81,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=1.34",
-      "sector": "Emerging Markets"
-    },
-    {
       "ticker": "XLY",
       "current_rv": 15.9,
       "baseline_rv": 21.0,
@@ -336,6 +322,20 @@
       "label": "---",
       "reason": "",
       "sector": "Nikkei 225"
+    },
+    {
+      "ticker": "ZN=F",
+      "current_rv": 3.5,
+      "baseline_rv": 4.9,
+      "z_score": -1.17,
+      "vrp": 0.009,
+      "beta_30d": -0.113,
+      "consec_vol": 0,
+      "excess_10d": -6.15,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.11",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "MCHI",
