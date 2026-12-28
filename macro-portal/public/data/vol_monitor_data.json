@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-28T14:02:25",
+  "scan_date": "2026-12-28T14:32:06",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -434,10 +434,10 @@
       "etfs": [
         "ALL"
       ],
-      "current": 469.268,
-      "baseline": 340.9176,
-      "z_score": 0.79,
-      "last_date": "2026-12-24"
+      "current": 450.086,
+      "baseline": 341.737,
+      "z_score": 0.66,
+      "last_date": "2026-12-27"
     },
     {
       "sid": "BAMLH0A0HYM2",

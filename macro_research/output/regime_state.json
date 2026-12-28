@@ -1,7 +1,7 @@
 {
   "confirmed": "mid_vix",
-  "pending": null,
-  "pending_count": 0,
-  "vix": 15.68,
-  "ts": "2026-12-24T17:54:53"
+  "pending": "low_vix",
+  "pending_count": 1,
+  "vix": 14.82,
+  "ts": "2026-12-28T14:32:36"
 }
