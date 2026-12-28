@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-28T15:02:15",
+  "scan_date": "2026-12-28T15:32:14",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -322,6 +322,20 @@
       "label": "WATCH",
       "reason": "beta=0.24",
       "sector": "Hang Seng"
+    },
+    {
+      "ticker": "^N225",
+      "current_rv": 22.7,
+      "baseline_rv": 32.0,
+      "z_score": -1.14,
+      "vrp": -0.0182,
+      "beta_30d": 0.715,
+      "consec_vol": 0,
+      "excess_10d": -4.01,
+      "level": 0,
+      "label": "---",
+      "reason": "",
+      "sector": "Nikkei 225"
     },
     {
       "ticker": "ZN=F",
