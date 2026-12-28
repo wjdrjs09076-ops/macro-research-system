@@ -522,3 +522,4 @@
 {"ts": "2026-12-25T02:57:22", "ticker": "XLE", "level": 2, "z_score": 2.28, "vrp": -0.0985, "reason": "vol z=2.3, VRP=-0.098, beta=0.35, 5d consec vol"}
 {"ts": "2026-12-26T02:33:22", "ticker": "XLE", "level": 2, "z_score": 2.28, "vrp": -0.0985, "reason": "vol z=2.3, VRP=-0.098, beta=0.35, 5d consec vol"}
 {"ts": "2026-12-27T05:11:17", "ticker": "XLE", "level": 2, "z_score": 2.28, "vrp": -0.0985, "reason": "vol z=2.3, VRP=-0.098, beta=0.35, 5d consec vol"}
+{"ts": "2026-12-28T02:18:53", "ticker": "XLE", "level": 2, "z_score": 2.28, "vrp": -0.0985, "reason": "vol z=2.3, VRP=-0.098, beta=0.35, 5d consec vol"}
