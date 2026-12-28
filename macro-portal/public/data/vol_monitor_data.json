@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-28T16:02:16",
+  "scan_date": "2026-12-28T16:32:02",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -338,20 +338,6 @@
       "sector": "Nikkei 225"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 3.5,
-      "baseline_rv": 4.9,
-      "z_score": -1.17,
-      "vrp": 0.009,
-      "beta_30d": -0.113,
-      "consec_vol": 0,
-      "excess_10d": -6.15,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.11",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "MCHI",
       "current_rv": 13.1,
       "baseline_rv": 19.3,
@@ -446,10 +432,10 @@
       "etfs": [
         "XLF"
       ],
-      "current": 3.612,
-      "baseline": 2.9699,
-      "z_score": -2.07,
-      "last_date": "2026-12-23"
+      "current": 3.576,
+      "baseline": 2.973,
+      "z_score": -1.92,
+      "last_date": "2026-12-24"
     },
     {
       "sid": "T10Y2Y",
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 24,
   "alert_count": 1,
   "high_count": 0
 }
