@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-28T18:31:55",
+  "scan_date": "2026-12-28T19:02:21",
   "etf_signals": [
     {
       "ticker": "XLE",
@@ -282,20 +282,6 @@
       "sector": "FTSE 250 (UK 내수)"
     },
     {
-      "ticker": "^KS11",
-      "current_rv": 39.1,
-      "baseline_rv": 60.1,
-      "z_score": -0.89,
-      "vrp": 0.0652,
-      "beta_30d": 0.457,
-      "consec_vol": 0,
-      "excess_10d": -7.2,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.46",
-      "sector": "KOSPI"
-    },
-    {
       "ticker": "FXI",
       "current_rv": 14.6,
       "baseline_rv": 18.9,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 24,
   "alert_count": 1,
   "high_count": 0
 }
