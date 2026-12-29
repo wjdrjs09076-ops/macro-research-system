@@ -62,21 +62,21 @@
   "fat_tail_alert|straddle": {
     "multiplier": 1.0,
     "killed": false,
-    "trades": 1,
-    "cohorts": 1,
+    "trades": 2,
+    "cohorts": 2,
     "win_rate": 0.0,
-    "avg_pnl_pct": -0.3957,
-    "avg_pnl_pct_eff": -0.3957,
-    "total_pnl": -139.0
+    "avg_pnl_pct": -0.2787,
+    "avg_pnl_pct_eff": -0.2787,
+    "total_pnl": -178.5
   },
   "co_crash_cluster|straddle": {
     "multiplier": 1.0,
     "killed": false,
-    "trades": 2,
-    "cohorts": 2,
+    "trades": 3,
+    "cohorts": 3,
     "win_rate": 0.0,
-    "avg_pnl_pct": -0.5178,
-    "avg_pnl_pct_eff": -0.5178,
-    "total_pnl": -469.0
+    "avg_pnl_pct": -0.5215,
+    "avg_pnl_pct_eff": -0.5215,
+    "total_pnl": -660.0
   }
 }
