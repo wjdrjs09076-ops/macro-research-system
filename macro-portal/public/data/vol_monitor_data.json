@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-29T15:02:36",
+  "scan_date": "2026-12-29T15:31:59",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -310,20 +310,6 @@
       "sector": "China Large-Cap"
     },
     {
-      "ticker": "MCHI",
-      "current_rv": 13.8,
-      "baseline_rv": 19.2,
-      "z_score": -1.09,
-      "vrp": 0.0196,
-      "beta_30d": 0.539,
-      "consec_vol": 0,
-      "excess_10d": -4.8,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=0.54",
-      "sector": "China Broad (MSCI)"
-    },
-    {
       "ticker": "EWY",
       "current_rv": 43.3,
       "baseline_rv": 67.0,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 25,
+  "flagged_count": 24,
   "alert_count": 0,
   "high_count": 0
 }
