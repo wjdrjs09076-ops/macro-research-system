@@ -6,9 +6,9 @@
     "pending_count": 0,
     "confirm_cycles": 2,
     "vix": 15.55,
-    "ts": "2026-12-30T14:32:35"
+    "ts": "2026-12-30T15:02:50"
   },
-  "generated": "2026-12-30T14:32:35",
+  "generated": "2026-12-30T15:02:50",
   "policy": {
     "long_straddle_rules": [
       "co_crash_cluster",
