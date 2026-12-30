@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-30T19:02:04",
+  "scan_date": "2026-12-30T19:32:04",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -352,6 +352,20 @@
       "sector": "Gold"
     },
     {
+      "ticker": "MCHI",
+      "current_rv": 12.4,
+      "baseline_rv": 19.2,
+      "z_score": -1.38,
+      "vrp": 0.031,
+      "beta_30d": 0.54,
+      "consec_vol": 0,
+      "excess_10d": -4.89,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.54",
+      "sector": "China Broad (MSCI)"
+    },
+    {
       "ticker": "FXI",
       "current_rv": 12.9,
       "baseline_rv": 18.9,
@@ -452,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 22,
+  "flagged_count": 23,
   "alert_count": 0,
   "high_count": 0
 }
