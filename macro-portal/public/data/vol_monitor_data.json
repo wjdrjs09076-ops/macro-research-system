@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-30T20:32:02",
+  "scan_date": "2026-12-30T22:42:49",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -182,20 +182,6 @@
       "label": "---",
       "reason": "",
       "sector": "Japan (MSCI)"
-    },
-    {
-      "ticker": "XLB",
-      "current_rv": 15.5,
-      "baseline_rv": 18.5,
-      "z_score": -0.57,
-      "vrp": 0.0222,
-      "beta_30d": 0.702,
-      "consec_vol": 4,
-      "excess_10d": -3.19,
-      "level": 0,
-      "label": "---",
-      "reason": "",
-      "sector": "Materials"
     },
     {
       "ticker": "XLY",
@@ -459,10 +445,10 @@
         "XLF",
         "TLT"
       ],
-      "current": 0.188,
-      "baseline": 0.4313,
-      "z_score": -1.82,
-      "last_date": "2026-12-29"
+      "current": 0.2,
+      "baseline": 0.4301,
+      "z_score": -1.71,
+      "last_date": "2026-12-30"
     }
   ],
   "china": [],
