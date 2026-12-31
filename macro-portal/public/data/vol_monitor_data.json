@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-31T19:32:03",
+  "scan_date": "2026-12-31T20:02:20",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -168,20 +168,6 @@
       "label": "WATCH",
       "reason": "beta=0.38",
       "sector": "FTSE 250 (UK 내수)"
-    },
-    {
-      "ticker": "EWJ",
-      "current_rv": 17.1,
-      "baseline_rv": 23.1,
-      "z_score": -0.73,
-      "vrp": 0.03,
-      "beta_30d": 0.945,
-      "consec_vol": 1,
-      "excess_10d": -0.66,
-      "level": 0,
-      "label": "---",
-      "reason": "",
-      "sector": "Japan (MSCI)"
     },
     {
       "ticker": "XLI",
