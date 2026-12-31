@@ -1,15 +1,15 @@
 {
-  "scan_date": "2026-12-31T03:31:34",
+  "scan_date": "2026-12-31T12:02:15",
   "etf_signals": [
     {
       "ticker": "ES=F",
       "current_rv": 21.5,
       "baseline_rv": 14.7,
       "z_score": 0.98,
-      "vrp": -0.0301,
+      "vrp": -0.0296,
       "beta_30d": 0.98,
       "consec_vol": 5,
-      "excess_10d": 0.78,
+      "excess_10d": 0.8,
       "level": 1,
       "label": "WATCH",
       "reason": "5d consec vol",
@@ -73,16 +73,16 @@
     },
     {
       "ticker": "GC=F",
-      "current_rv": 23.6,
+      "current_rv": 23.2,
       "baseline_rv": 25.0,
-      "z_score": -0.17,
-      "vrp": 0.0008,
-      "beta_30d": 0.687,
+      "z_score": -0.22,
+      "vrp": 0.0004,
+      "beta_30d": 0.702,
       "consec_vol": 5,
-      "excess_10d": -10.4,
+      "excess_10d": -11.71,
       "level": 1,
       "label": "WATCH",
-      "reason": "beta=0.69, 5d consec vol",
+      "reason": "5d consec vol",
       "sector": "Gold Futures"
     },
     {
@@ -142,6 +142,20 @@
       "sector": "UK (MSCI)"
     },
     {
+      "ticker": "CL=F",
+      "current_rv": 41.5,
+      "baseline_rv": 57.4,
+      "z_score": -0.67,
+      "vrp": 0.024,
+      "beta_30d": -0.035,
+      "consec_vol": 0,
+      "excess_10d": -5.52,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=-0.03",
+      "sector": "WTI Crude Futures"
+    },
+    {
       "ticker": "^FTMC",
       "current_rv": 10.0,
       "baseline_rv": 13.3,
@@ -182,20 +196,6 @@
       "label": "---",
       "reason": "",
       "sector": "Industrials"
-    },
-    {
-      "ticker": "CL=F",
-      "current_rv": 37.2,
-      "baseline_rv": 57.4,
-      "z_score": -0.85,
-      "vrp": 0.0488,
-      "beta_30d": -0.072,
-      "consec_vol": 0,
-      "excess_10d": -2.33,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.07",
-      "sector": "WTI Crude Futures"
     },
     {
       "ticker": "^HSI",
@@ -395,16 +395,16 @@
     },
     {
       "ticker": "ZN=F",
-      "current_rv": 2.2,
+      "current_rv": 2.5,
       "baseline_rv": 4.9,
-      "z_score": -2.25,
-      "vrp": 0.0214,
-      "beta_30d": -0.112,
+      "z_score": -1.96,
+      "vrp": 0.0168,
+      "beta_30d": -0.115,
       "consec_vol": 0,
-      "excess_10d": -7.8,
+      "excess_10d": -7.49,
       "level": 1,
       "label": "WATCH",
-      "reason": "beta=-0.11",
+      "reason": "beta=-0.12",
       "sector": "10Y Treasury Futures"
     },
     {
