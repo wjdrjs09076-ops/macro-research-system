@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-31T18:32:08",
+  "scan_date": "2026-12-31T19:02:11",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -394,20 +394,6 @@
       "sector": "Gold"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 2.5,
-      "baseline_rv": 4.9,
-      "z_score": -1.96,
-      "vrp": 0.0168,
-      "beta_30d": -0.115,
-      "consec_vol": 0,
-      "excess_10d": -7.49,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.12",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "XLV",
       "current_rv": 7.1,
       "baseline_rv": 17.9,
@@ -466,7 +452,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 24,
+  "flagged_count": 23,
   "alert_count": 0,
   "high_count": 0
 }
