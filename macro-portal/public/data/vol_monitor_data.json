@@ -1,5 +1,5 @@
 {
-  "scan_date": "2027-01-01T14:31:47",
+  "scan_date": "2027-01-01T15:02:08",
   "etf_signals": [
     {
       "ticker": "ES=F",
@@ -154,6 +154,20 @@
       "label": "WATCH",
       "reason": "beta=-0.09",
       "sector": "WTI Crude Futures"
+    },
+    {
+      "ticker": "^FTSE",
+      "current_rv": 9.5,
+      "baseline_rv": 12.1,
+      "z_score": -0.6,
+      "vrp": 0.0114,
+      "beta_30d": 0.314,
+      "consec_vol": 4,
+      "excess_10d": -2.25,
+      "level": 1,
+      "label": "WATCH",
+      "reason": "beta=0.31",
+      "sector": "FTSE 100"
     },
     {
       "ticker": "EWJ",
@@ -452,7 +466,7 @@
     }
   ],
   "china": [],
-  "flagged_count": 23,
+  "flagged_count": 24,
   "alert_count": 0,
   "high_count": 0
 }
