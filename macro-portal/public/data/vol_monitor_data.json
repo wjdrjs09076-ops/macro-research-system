@@ -1,11 +1,11 @@
 {
-  "scan_date": "2026-12-31T20:31:50",
+  "scan_date": "2027-01-01T01:33:11",
   "etf_signals": [
     {
       "ticker": "ES=F",
-      "current_rv": 21.5,
+      "current_rv": 23.2,
       "baseline_rv": 14.7,
-      "z_score": 0.98,
+      "z_score": 1.23,
       "vrp": -0.0296,
       "beta_30d": 0.98,
       "consec_vol": 5,
@@ -72,18 +72,18 @@
       "sector": "FTSE 100"
     },
     {
-      "ticker": "GC=F",
-      "current_rv": 23.2,
-      "baseline_rv": 25.0,
-      "z_score": -0.22,
-      "vrp": 0.0004,
-      "beta_30d": 0.702,
-      "consec_vol": 5,
-      "excess_10d": -11.71,
+      "ticker": "ZN=F",
+      "current_rv": 4.9,
+      "baseline_rv": 4.8,
+      "z_score": 0.0,
+      "vrp": 0.0168,
+      "beta_30d": -0.115,
+      "consec_vol": 1,
+      "excess_10d": -7.49,
       "level": 1,
       "label": "WATCH",
-      "reason": "5d consec vol",
-      "sector": "Gold Futures"
+      "reason": "beta=-0.12",
+      "sector": "10Y Treasury Futures"
     },
     {
       "ticker": "XLF",
@@ -100,18 +100,32 @@
       "sector": "Financials / Banking"
     },
     {
-      "ticker": "^STOXX50E",
-      "current_rv": 14.4,
-      "baseline_rv": 16.3,
-      "z_score": -0.33,
-      "vrp": -0.0044,
-      "beta_30d": 0.533,
-      "consec_vol": 3,
-      "excess_10d": -0.28,
+      "ticker": "GC=F",
+      "current_rv": 22.1,
+      "baseline_rv": 25.0,
+      "z_score": -0.35,
+      "vrp": 0.0004,
+      "beta_30d": 0.702,
+      "consec_vol": 4,
+      "excess_10d": -11.71,
+      "level": 0,
+      "label": "---",
+      "reason": "",
+      "sector": "Gold Futures"
+    },
+    {
+      "ticker": "CL=F",
+      "current_rv": 48.2,
+      "baseline_rv": 57.3,
+      "z_score": -0.38,
+      "vrp": 0.024,
+      "beta_30d": -0.035,
+      "consec_vol": 0,
+      "excess_10d": -5.52,
       "level": 1,
       "label": "WATCH",
-      "reason": "beta=0.53",
-      "sector": "Euro Stoxx 50"
+      "reason": "beta=-0.03",
+      "sector": "WTI Crude Futures"
     },
     {
       "ticker": "XAR",
@@ -142,18 +156,18 @@
       "sector": "UK (MSCI)"
     },
     {
-      "ticker": "CL=F",
-      "current_rv": 41.5,
-      "baseline_rv": 57.4,
+      "ticker": "^STOXX50E",
+      "current_rv": 12.3,
+      "baseline_rv": 16.3,
       "z_score": -0.67,
-      "vrp": 0.024,
-      "beta_30d": -0.035,
-      "consec_vol": 0,
-      "excess_10d": -5.52,
+      "vrp": -0.0044,
+      "beta_30d": 0.533,
+      "consec_vol": 2,
+      "excess_10d": -0.28,
       "level": 1,
       "label": "WATCH",
-      "reason": "beta=-0.03",
-      "sector": "WTI Crude Futures"
+      "reason": "beta=0.53",
+      "sector": "Euro Stoxx 50"
     },
     {
       "ticker": "^FTMC",
@@ -394,20 +408,6 @@
       "sector": "Gold"
     },
     {
-      "ticker": "ZN=F",
-      "current_rv": 2.5,
-      "baseline_rv": 4.9,
-      "z_score": -1.96,
-      "vrp": 0.0168,
-      "beta_30d": -0.115,
-      "consec_vol": 0,
-      "excess_10d": -7.49,
-      "level": 1,
-      "label": "WATCH",
-      "reason": "beta=-0.12",
-      "sector": "10Y Treasury Futures"
-    },
-    {
       "ticker": "XLV",
       "current_rv": 7.1,
       "baseline_rv": 17.9,
@@ -447,7 +447,7 @@
         "XLF"
       ],
       "current": 3.534,
-      "baseline": 2.9844,
+      "baseline": 2.9856,
       "z_score": -1.72,
       "last_date": "2026-12-30"
     },
@@ -459,14 +459,14 @@
         "XLF",
         "TLT"
       ],
-      "current": 0.2,
-      "baseline": 0.4292,
-      "z_score": -1.71,
-      "last_date": "2026-12-30"
+      "current": 0.212,
+      "baseline": 0.4271,
+      "z_score": -1.6,
+      "last_date": "2026-12-31"
     }
   ],
   "china": [],
-  "flagged_count": 24,
+  "flagged_count": 23,
   "alert_count": 0,
   "high_count": 0
 }
